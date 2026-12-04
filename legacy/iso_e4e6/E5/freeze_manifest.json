@@ -1,0 +1,14 @@
+{
+  "time_unix": 1792021083.7484102,
+  "hashes": {
+    "E5/SPEC.md": "b4ee2f7bbed4ed16490e62952f8783a181e9d5864a2b9a1f3d0c7ed8db6bfba4",
+    "E5/src/launch.py": "47b3588be5df07a3a8c61f2eb112820f3793a8dbaf90569f77615c8b9c801b96",
+    "shared/src/learning_core.py": "de4585d5577e2b7d4bae5dbd674a3f4e4e97fa763d17f07aeaf2725c7f5d52e9",
+    "shared/src/geometry_core.py": "fec3c0be1dd10e5b840a489cade37dca92d1fa4e043e397d835406024413515a",
+    "shared/src/round3.py": "9c614530082e23542f2aad3848c53b123b71b36f9c881d8b0f0596a9d3701c02",
+    "shared/src/experiment.py": "5c0cec504501dff59e8bb219fadeb0c9b548dd0522a8ff4ca8ff215f6e8ad7ca",
+    "shared/src/run_learning.py": "044ca06c093ae8df81b2212754ed9969ce2a045eb202d637aa171b7809642d92",
+    "shared/configs/config.json": "bae40a4fe67af31caff13f698833bdb8cb7162a61ef49333af37c5f3beaf0b92",
+    "infra/gtask.py": "383dd41caa37268d1a73b1e4c9e18c3ae76d071ead0e50df12994d4f1d27e08f"
+  }
+}

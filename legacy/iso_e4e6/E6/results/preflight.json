@@ -1,0 +1,380 @@
+{
+  "max_fd_abs": 1.9652468194464312e-10,
+  "score_linear_moment_max_z": 1.520897396410554,
+  "polar_left_factor_error": 8.0503132006544e-16,
+  "polar_right_factor_mismatch": 2.494818471500568,
+  "pinv_reference_match": true,
+  "polar_quantized_decode_unitary": true,
+  "Ahat_original_estimator_match": true,
+  "independent_streams": true,
+  "geometry": [
+    {
+      "spectrum": "isotropic",
+      "direction": "parallel",
+      "displacement_lambda": 0.38,
+      "rho": {
+        "real": 0.008968896645303037,
+        "imag": -2.2263768508105568e-17
+      },
+      "magnitude": 0.008968896645303037,
+      "phase_degrees": -1.4222707898398602e-13,
+      "doppler_degrees": -3.559652572704408e-15,
+      "joint_factor_error": 2.3602312231035613e-15,
+      "R0_condition": 2.333738505687433,
+      "exact_pinv_M_norm": 1.020659125986377,
+      "norm_group": "small",
+      "exact_pinv_rank": 2,
+      "exact_A_singular_values": [
+        1.016236075441677,
+        0.9797590346665334,
+        0.004372217343586306
+      ],
+      "untruncated_pinv_norm": 228.71690069729038
+    },
+    {
+      "spectrum": "isotropic",
+      "direction": "parallel",
+      "displacement_lambda": 0.4,
+      "rho": {
+        "real": -0.05496036024345231,
+        "imag": -1.7603349040517318e-17
+      },
+      "magnitude": 0.05496036024345231,
+      "phase_degrees": -180.0,
+      "doppler_degrees": -3.747002708109903e-15,
+      "joint_factor_error": 3.0825094111982992e-15,
+      "R0_condition": 2.333738505687433,
+      "exact_pinv_M_norm": 1.015374412540079,
+      "norm_group": "small",
+      "exact_pinv_rank": 2,
+      "exact_A_singular_values": [
+        1.0221712082002905,
+        0.9848583809576033,
+        0.03314427087877315
+      ],
+      "untruncated_pinv_norm": 30.171126818796246
+    },
+    {
+      "spectrum": "isotropic",
+      "direction": "parallel",
+      "displacement_lambda": 0.42,
+      "rho": {
+        "real": -0.11492406330432071,
+        "imag": -2.5017250475423335e-17
+      },
+      "magnitude": 0.11492406330432071,
+      "phase_degrees": -180.0,
+      "doppler_degrees": -3.9343528435153985e-15,
+      "joint_factor_error": 2.4213458936516325e-15,
+      "R0_condition": 2.333738505687433,
+      "exact_pinv_M_norm": 1.0108408527814101,
+      "norm_group": "small",
+      "exact_pinv_rank": 2,
+      "exact_A_singular_values": [
+        1.028939890885376,
+        0.9892754109100546,
+        0.05488051508680505
+      ],
+      "untruncated_pinv_norm": 18.221403323534595
+    },
+    {
+      "spectrum": "isotropic",
+      "direction": "parallel",
+      "displacement_lambda": 0.55,
+      "rho": {
+        "real": -0.3736386459163091,
+        "imag": 2.3920009492293772e-17
+      },
+      "magnitude": 0.3736386459163091,
+      "phase_degrees": 180.0,
+      "doppler_degrees": -5.152128723651118e-15,
+      "joint_factor_error": 2.636049172407288e-15,
+      "R0_condition": 2.333738505687433,
+      "exact_pinv_M_norm": 0.9990552202766381,
+      "norm_group": "small",
+      "exact_pinv_rank": 2,
+      "exact_A_singular_values": [
+        1.0036993543195496,
+        1.0009456731762043,
+        0.08134764173895513
+      ],
+      "untruncated_pinv_norm": 12.292919359715473
+    },
+    {
+      "spectrum": "isotropic",
+      "direction": "parallel",
+      "displacement_lambda": 0.7,
+      "rho": {
+        "real": -0.34261529613637354,
+        "imag": 5.838884949739645e-17
+      },
+      "magnitude": 0.34261529613637354,
+      "phase_degrees": 180.0,
+      "doppler_degrees": -6.557254739192331e-15,
+      "joint_factor_error": 2.296176346832816e-15,
+      "R0_condition": 2.333738505687433,
+      "exact_pinv_M_norm": 1.5859464741833638,
+      "norm_group": "small",
+      "exact_pinv_rank": 2,
+      "exact_A_singular_values": [
+        1.00404369341896,
+        0.6305383039581585,
+        0.034646736380097604
+      ],
+      "untruncated_pinv_norm": 28.862747389229938
+    },
+    {
+      "spectrum": "isotropic",
+      "direction": "parallel",
+      "displacement_lambda": 0.6098349456332522,
+      "rho": {
+        "real": -0.4027593957025529,
+        "imag": 1.5040421276689042e-17
+      },
+      "magnitude": 0.4027593957025529,
+      "phase_degrees": 180.0,
+      "doppler_degrees": -5.71263298196963e-15,
+      "joint_factor_error": 2.304470286807289e-15,
+      "R0_condition": 2.333738505687433,
+      "exact_pinv_M_norm": 1.113121712094882,
+      "norm_group": "small",
+      "exact_pinv_rank": 2,
+      "exact_A_singular_values": [
+        1.0055108987878294,
+        0.8983743548744654,
+        0.06371128035225931
+      ],
+      "untruncated_pinv_norm": 15.695807625761176
+    },
+    {
+      "spectrum": "broad",
+      "direction": "parallel",
+      "displacement_lambda": 0.1,
+      "rho": {
+        "real": 0.8967938574051233,
+        "imag": 0.2393624233523667
+      },
+      "magnitude": 0.9281883388583797,
+      "phase_degrees": 14.944383543052565,
+      "doppler_degrees": 14.403905145611592,
+      "joint_factor_error": 6.7723249025079484e-15,
+      "R0_condition": 3.9770166563984155,
+      "exact_pinv_M_norm": 1.1394232434367442,
+      "norm_group": "small",
+      "exact_pinv_rank": 3,
+      "exact_A_singular_values": [
+        1.00760223775826,
+        0.9988290800326922,
+        0.877637002545065
+      ],
+      "untruncated_pinv_norm": 1.139423243436744
+    },
+    {
+      "spectrum": "broad",
+      "direction": "parallel",
+      "displacement_lambda": 0.2,
+      "rho": {
+        "real": 0.6173817183120146,
+        "imag": 0.4111244450264906
+      },
+      "magnitude": 0.7417435509690904,
+      "phase_degrees": 33.66028622109909,
+      "doppler_degrees": 28.807810291223184,
+      "joint_factor_error": 6.4054973828122474e-15,
+      "R0_condition": 3.9770166563984155,
+      "exact_pinv_M_norm": 1.6255872118139627,
+      "norm_group": "small",
+      "exact_pinv_rank": 3,
+      "exact_A_singular_values": [
+        1.0056729195559357,
+        0.9798072098961855,
+        0.6151623196420931
+      ],
+      "untruncated_pinv_norm": 1.625587211813963
+    },
+    {
+      "spectrum": "broad",
+      "direction": "parallel",
+      "displacement_lambda": 0.3,
+      "rho": {
+        "real": 0.242675525195641,
+        "imag": 0.4690314155981052
+      },
+      "magnitude": 0.5280926806413271,
+      "phase_degrees": 62.64308273646639,
+      "doppler_degrees": 43.21171543683477,
+      "joint_factor_error": 5.957823364873661e-15,
+      "R0_condition": 3.9770166563984155,
+      "exact_pinv_M_norm": 2.9801640363473245,
+      "norm_group": "large",
+      "exact_pinv_rank": 3,
+      "exact_A_singular_values": [
+        1.0183299110036081,
+        0.9728401478385746,
+        0.33555199908581607
+      ],
+      "untruncated_pinv_norm": 2.9801640363473263
+    },
+    {
+      "spectrum": "broad",
+      "direction": "parallel",
+      "displacement_lambda": 0.4,
+      "rho": {
+        "real": -0.12156654501212669,
+        "imag": 0.4024228107404665
+      },
+      "magnitude": 0.42038380495737787,
+      "phase_degrees": 106.80886396969304,
+      "doppler_degrees": 57.61562058244637,
+      "joint_factor_error": 6.317069316083269e-15,
+      "R0_condition": 3.9770166563984155,
+      "exact_pinv_M_norm": 5.549749824407666,
+      "norm_group": "large",
+      "exact_pinv_rank": 3,
+      "exact_A_singular_values": [
+        1.0634013926787553,
+        0.9887769597355582,
+        0.18018830247122564
+      ],
+      "untruncated_pinv_norm": 5.549749824407667
+    },
+    {
+      "spectrum": "broad",
+      "direction": "parallel",
+      "displacement_lambda": 0.5,
+      "rho": {
+        "real": -0.37809278186178974,
+        "imag": 0.23871688209523328
+      },
+      "magnitude": 0.4471463982783004,
+      "phase_degrees": 147.7328666190035,
+      "doppler_degrees": 72.01952572805796,
+      "joint_factor_error": 6.363841720436386e-15,
+      "R0_condition": 3.9770166563984155,
+      "exact_pinv_M_norm": 8.16957461945299,
+      "norm_group": "large",
+      "exact_pinv_rank": 3,
+      "exact_A_singular_values": [
+        1.0974351729630958,
+        0.9999999999999998,
+        0.12240539398695847
+      ],
+      "untruncated_pinv_norm": 8.169574619452993
+    },
+    {
+      "spectrum": "k50",
+      "direction": "parallel",
+      "displacement_lambda": 0.1,
+      "rho": {
+        "real": 0.8718296326940257,
+        "imag": 0.48712601138349987
+      },
+      "magnitude": 0.9986884696489678,
+      "phase_degrees": 29.193835042683606,
+      "doppler_degrees": 29.193073933315432,
+      "joint_factor_error": 4.341286128532029e-15,
+      "R0_condition": 2005.165129000128,
+      "exact_pinv_M_norm": 1.4134873646341013,
+      "norm_group": "small",
+      "exact_pinv_rank": 3,
+      "exact_A_singular_values": [
+        1.4071435494958662,
+        1.0003884432668484,
+        0.7074700666028688
+      ],
+      "untruncated_pinv_norm": 1.4134873646340997
+    },
+    {
+      "spectrum": "k50",
+      "direction": "parallel",
+      "displacement_lambda": 0.2,
+      "rho": {
+        "real": 0.5213579685962068,
+        "imag": 0.8471980129682347
+      },
+      "magnitude": 0.9947656028412364,
+      "phase_degrees": 58.392235553106985,
+      "doppler_degrees": 58.386147866630864,
+      "joint_factor_error": 4.570292869757314e-15,
+      "R0_condition": 2005.165129000128,
+      "exact_pinv_M_norm": 1.9583998822951316,
+      "norm_group": "small",
+      "exact_pinv_rank": 3,
+      "exact_A_singular_values": [
+        1.9239435797238253,
+        1.0013161333261114,
+        0.5106209457223094
+      ],
+      "untruncated_pinv_norm": 1.9583998822951325
+    },
+    {
+      "spectrum": "k50",
+      "direction": "parallel",
+      "displacement_lambda": 0.3,
+      "rho": {
+        "real": 0.04138841855372222,
+        "imag": 0.9873993303561114
+      },
+      "magnitude": 0.9882663804754643,
+      "phase_degrees": 87.59976105587484,
+      "doppler_degrees": 87.5792217999463,
+      "joint_factor_error": 4.870223723772109e-15,
+      "R0_condition": 2005.165129000128,
+      "exact_pinv_M_norm": 2.634344829006258,
+      "norm_group": "large",
+      "exact_pinv_rank": 3,
+      "exact_A_singular_values": [
+        2.5333168091385305,
+        1.0021415083633998,
+        0.379601026027115
+      ],
+      "untruncated_pinv_norm": 2.634344829006257
+    },
+    {
+      "spectrum": "k50",
+      "direction": "parallel",
+      "displacement_lambda": 0.4,
+      "rho": {
+        "real": -0.4418408503194405,
+        "imag": 0.8739017265435997
+      },
+      "magnitude": 0.9792484693206779,
+      "phase_degrees": 116.82095918568449,
+      "doppler_degrees": 116.77229573326173,
+      "joint_factor_error": 5.0550592170733985e-15,
+      "R0_condition": 2005.165129000128,
+      "exact_pinv_M_norm": 0.9980060656315639,
+      "norm_group": "small",
+      "exact_pinv_rank": 2,
+      "exact_A_singular_values": [
+        3.221493562924951,
+        1.0019979180859737,
+        0.2901017821977639
+      ],
+      "untruncated_pinv_norm": 3.447066034631579
+    },
+    {
+      "spectrum": "k50",
+      "direction": "parallel",
+      "displacement_lambda": 0.5,
+      "rho": {
+        "real": -0.8029050157368784,
+        "imag": 0.5403364781093069
+      },
+      "magnitude": 0.9677912863169448,
+      "phase_degrees": 146.06035973346647,
+      "doppler_degrees": 145.96536966657715,
+      "joint_factor_error": 6.687995672764412e-15,
+      "R0_condition": 2005.165129000128,
+      "exact_pinv_M_norm": 1.0000000000000093,
+      "norm_group": "small",
+      "exact_pinv_rank": 2,
+      "exact_A_singular_values": [
+        3.980680233611017,
+        0.9999999999999906,
+        0.22672624923994364
+      ],
+      "untruncated_pinv_norm": 4.41060531523063
+    }
+  ]
+}

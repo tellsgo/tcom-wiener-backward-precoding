@@ -1,0 +1,1 @@
+{"argv": ["/usr/bin/env", "PYTHONDONTWRITEBYTECODE=1", "TMPDIR=$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_073456/tmp", "/usr/bin/python3", "-u", "E5/src/launch.py"], "cwd": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_073456", "created": 1792021120.3284721}

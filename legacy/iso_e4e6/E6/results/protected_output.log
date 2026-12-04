@@ -1,0 +1,34 @@
+E6 tune isotropic 0.38 63
+E6 tune isotropic 0.4 126
+E6 tune isotropic 0.42 189
+E6 tune isotropic 0.55 252
+E6 tune isotropic 0.7 315
+E6 tune isotropic 0.6098349456332522 378
+E6 tune broad 0.1 441
+E6 tune broad 0.2 504
+E6 tune broad 0.3 567
+E6 tune broad 0.4 630
+E6 tune broad 0.5 693
+E6 tune k50 0.1 756
+E6 tune k50 0.2 819
+E6 tune k50 0.3 882
+E6 tune k50 0.4 945
+E6 tune k50 0.5 1008
+E6 selected {'phase_64': 0.3, 'pinv_64': 0.3, 'polar_64': 0.3}
+E6 eval isotropic 0.38 24
+E6 eval isotropic 0.4 48
+E6 eval isotropic 0.42 72
+E6 eval isotropic 0.55 96
+E6 eval isotropic 0.7 120
+E6 eval isotropic 0.6098349456332522 144
+E6 eval broad 0.1 168
+E6 eval broad 0.2 192
+E6 eval broad 0.3 216
+E6 eval broad 0.4 240
+E6 eval broad 0.5 264
+E6 eval k50 0.1 288
+E6 eval k50 0.2 312
+E6 eval k50 0.3 336
+E6 eval k50 0.4 360
+E6 eval k50 0.5 384
+DONE E6 14.870224952697754
