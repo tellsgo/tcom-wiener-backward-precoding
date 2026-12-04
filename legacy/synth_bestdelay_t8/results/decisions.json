@@ -1,0 +1,53 @@
+{
+  "T8.1": {
+    "verdict": "在本轮冻结设置下支持",
+    "details": "已完整检验 6/6 格；max CE(phase)−CE(wait)=0.004630（支持界 .005，证伪界 >.02）",
+    "evidence": [
+      "results/formal/CDL_A_3/summary.json",
+      "results/formal/CDL_A_30/summary.json",
+      "results/formal/CDL_B_3/summary.json",
+      "results/formal/CDL_B_30/summary.json",
+      "results/formal/CDL_C_3/summary.json",
+      "results/formal/CDL_C_30/summary.json"
+    ],
+    "first_stop": null
+  },
+  "T8.2": {
+    "verdict": "在本轮冻结设置下支持",
+    "details": "酉校正优于较佳等待 5/6 格（要求≥4/6）；等待领先>.02 的格数 0（证伪要求≥3）",
+    "evidence": [
+      "results/formal/CDL_A_3/summary.json",
+      "results/formal/CDL_A_30/summary.json",
+      "results/formal/CDL_B_3/summary.json",
+      "results/formal/CDL_B_30/summary.json",
+      "results/formal/CDL_C_3/summary.json",
+      "results/formal/CDL_C_30/summary.json"
+    ],
+    "first_stop": null
+  },
+  "T8.3": {
+    "verdict": "在本轮冻结设置下支持",
+    "details": "已完整检验 6/6 格；max CE(fixed)−CE(lap)=0.000339（支持界 .003，证伪界 >.01）",
+    "evidence": [
+      "results/formal/n7_a15/summary.json",
+      "results/formal/n7_a37/summary.json",
+      "results/formal/n7_a73/summary.json",
+      "results/formal/n9_a15/summary.json",
+      "results/formal/n9_a37/summary.json",
+      "results/formal/n9_a73/summary.json"
+    ],
+    "first_stop": null
+  },
+  "T8.4": {
+    "verdict": "在本轮冻结设置下支持",
+    "details": "符合 score≤.351P 的已检验格 5；min CE(lap)−CE(fixed)=0.156351（支持界 .1，证伪界 <.05）",
+    "evidence": [
+      "results/formal/CDL_A_3/summary.json",
+      "results/formal/CDL_B_3/summary.json",
+      "results/formal/CDL_B_30/summary.json",
+      "results/formal/CDL_C_3/summary.json",
+      "results/formal/CDL_C_30/summary.json"
+    ],
+    "first_stop": null
+  }
+}

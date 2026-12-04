@@ -1,0 +1,1 @@
+报告阶段首次直接执行报源码UTF-8解码SyntaxError；原文件经UTF-8解码和ast.parse核验均有效。一次改为ASCII转义的尝试触发Python3.9 f-string表达式不能含反斜线错误，均在生成报告前退出。最终恢复原UTF-8内容、加入编码声明并拆分过长列表源代码行；根因未断言，未改实验源码/数据/判定规则。两次失败源码与日志保留于revisions/report_attempt1及report_attempt2。

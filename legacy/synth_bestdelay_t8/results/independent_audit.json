@@ -1,0 +1,182 @@
+{
+  "passed": true,
+  "finished_utc": "2026-10-25T02:11:33.684330+00:00",
+  "elapsed_s": 8.056447982788086,
+  "rows_recomputed": 3120,
+  "raw_worlds_checked": 120,
+  "max_ce_error": 2.0816681711721685e-17,
+  "max_accuracy_error": 0.0,
+  "max_unitarity_error": 6.43703076990256e-15,
+  "freeze_pass": true,
+  "readonly_sources_unchanged": true,
+  "cells": [
+    {
+      "stage": "preflight",
+      "cell": "CDL_A_3",
+      "seeds": 2,
+      "rows": 96,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "CDL_A_30",
+      "seeds": 2,
+      "rows": 96,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "CDL_B_3",
+      "seeds": 2,
+      "rows": 96,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "CDL_B_30",
+      "seeds": 2,
+      "rows": 96,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "CDL_C_3",
+      "seeds": 2,
+      "rows": 96,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "CDL_C_30",
+      "seeds": 2,
+      "rows": 96,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "n7_a15",
+      "seeds": 2,
+      "rows": 8,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "n7_a37",
+      "seeds": 2,
+      "rows": 8,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "n7_a73",
+      "seeds": 2,
+      "rows": 8,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "n9_a15",
+      "seeds": 2,
+      "rows": 8,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "n9_a37",
+      "seeds": 2,
+      "rows": 8,
+      "passed": true
+    },
+    {
+      "stage": "preflight",
+      "cell": "n9_a73",
+      "seeds": 2,
+      "rows": 8,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "CDL_A_3",
+      "seeds": 8,
+      "rows": 384,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "CDL_A_30",
+      "seeds": 8,
+      "rows": 384,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "CDL_B_3",
+      "seeds": 8,
+      "rows": 384,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "CDL_B_30",
+      "seeds": 8,
+      "rows": 384,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "CDL_C_3",
+      "seeds": 8,
+      "rows": 384,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "CDL_C_30",
+      "seeds": 8,
+      "rows": 384,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "n7_a15",
+      "seeds": 8,
+      "rows": 32,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "n7_a37",
+      "seeds": 8,
+      "rows": 32,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "n7_a73",
+      "seeds": 8,
+      "rows": 32,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "n9_a15",
+      "seeds": 8,
+      "rows": 32,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "n9_a37",
+      "seeds": 8,
+      "rows": 32,
+      "passed": true
+    },
+    {
+      "stage": "formal",
+      "cell": "n9_a73",
+      "seeds": 8,
+      "rows": 32,
+      "passed": true
+    }
+  ]
+}

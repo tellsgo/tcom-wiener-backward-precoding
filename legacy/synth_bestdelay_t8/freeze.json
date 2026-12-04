@@ -1,0 +1,14 @@
+{
+  "time": "2026-10-25T02:09:08.220712+00:00",
+  "hashes": {
+    "SPEC.md": "975010cc89c0f23e34a1e8eac16a9cd407442b0ae372bea0c641770b0f85ce93",
+    "configs/config.json": "93bae6daf2bba839e44f5d6fe958253fa4e843f68008dfdc4147bcf284448932",
+    "src/experiment.py": "f05335545a7ec50147895eb737da3010baebbd68c30a362266843304d4ef9cba",
+    "src/g41.py": "c052ced0e1fbf1f3265c8ef661e5b22c1b585b700c7e59a979dc2c1fbc8fd1b2",
+    "src/g42.py": "faa8453066e99fa200152be9cc34b4c0f02f80b282825d985ec099f0428b8f97",
+    "src/g53.py": "c4e8d2e793dbcf872811de8ffdd5e9e1bf0854f712f30e3d93423e691f08d43e",
+    "src/primitives.py": "592396a9cbcf6de15040adef7836c3fb4e3aa6840bc84169316d0bdab348ddaa",
+    "src/t2.py": "3f0d4d5228fb410871814eda9bacb673b65b4f37bd640ba1d43a6e5dcbd646bc"
+  },
+  "revision": 2
+}

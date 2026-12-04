@@ -1,0 +1,22 @@
+{
+  "new_seeds": [
+    773469009455658388,
+    798792380026865117,
+    123126408246392182,
+    792732479456001164,
+    380387193924152478,
+    273637288569631936,
+    712582309152624605,
+    748170795702654680,
+    1033427638200534702,
+    829934282874887187,
+    582452192320615180,
+    1013947207290821769
+  ],
+  "disjoint": true,
+  "historical_scope": [
+    "T2 configs/config.json",
+    "G42 configs/config.json"
+  ],
+  "limitation": "Only explicitly authorized source run configurations searched; not all historical sessions."
+}

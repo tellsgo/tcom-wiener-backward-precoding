@@ -1,0 +1,230 @@
+{
+  "CDL_A_3": {
+    "passed": true,
+    "csi_accuracy": 0.9864273071289062,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "procrustes_stat",
+      "procrustes_stat_fixed",
+      "wait",
+      "wait_phase"
+    ],
+    "required_arms": [
+      "wait_phase",
+      "wait",
+      "procrustes_stat",
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "CDL_A_30": {
+    "passed": true,
+    "csi_accuracy": 0.9864273071289062,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "procrustes_stat",
+      "procrustes_stat_fixed",
+      "wait",
+      "wait_phase"
+    ],
+    "required_arms": [
+      "wait_phase",
+      "wait",
+      "procrustes_stat",
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "CDL_B_3": {
+    "passed": true,
+    "csi_accuracy": 0.98846435546875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "procrustes_stat",
+      "procrustes_stat_fixed",
+      "wait",
+      "wait_phase"
+    ],
+    "required_arms": [
+      "wait_phase",
+      "wait",
+      "procrustes_stat",
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "CDL_B_30": {
+    "passed": true,
+    "csi_accuracy": 0.98846435546875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "procrustes_stat",
+      "procrustes_stat_fixed",
+      "wait",
+      "wait_phase"
+    ],
+    "required_arms": [
+      "wait_phase",
+      "wait",
+      "procrustes_stat",
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "CDL_C_3": {
+    "passed": true,
+    "csi_accuracy": 0.9901580810546875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "procrustes_stat",
+      "procrustes_stat_fixed",
+      "wait",
+      "wait_phase"
+    ],
+    "required_arms": [
+      "wait_phase",
+      "wait",
+      "procrustes_stat",
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "CDL_C_30": {
+    "passed": true,
+    "csi_accuracy": 0.9901580810546875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "procrustes_stat",
+      "procrustes_stat_fixed",
+      "wait",
+      "wait_phase"
+    ],
+    "required_arms": [
+      "wait_phase",
+      "wait",
+      "procrustes_stat",
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "n7_a15": {
+    "passed": true,
+    "csi_accuracy": 0.99676513671875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "polar_64",
+      "procrustes_stat_fixed"
+    ],
+    "required_arms": [
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "polar_64",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "n7_a37": {
+    "passed": true,
+    "csi_accuracy": 0.99676513671875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "polar_64",
+      "procrustes_stat_fixed"
+    ],
+    "required_arms": [
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "polar_64",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "n7_a73": {
+    "passed": true,
+    "csi_accuracy": 0.99676513671875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "polar_64",
+      "procrustes_stat_fixed"
+    ],
+    "required_arms": [
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "polar_64",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "n9_a15": {
+    "passed": true,
+    "csi_accuracy": 0.996826171875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "polar_64",
+      "procrustes_stat_fixed"
+    ],
+    "required_arms": [
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "polar_64",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "n9_a37": {
+    "passed": true,
+    "csi_accuracy": 0.996826171875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "polar_64",
+      "procrustes_stat_fixed"
+    ],
+    "required_arms": [
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "polar_64",
+      "CSI"
+    ],
+    "missing_arms": []
+  },
+  "n9_a73": {
+    "passed": true,
+    "csi_accuracy": 0.996826171875,
+    "available_arms": [
+      "CSI",
+      "lap_stat",
+      "polar_64",
+      "procrustes_stat_fixed"
+    ],
+    "required_arms": [
+      "lap_stat",
+      "procrustes_stat_fixed",
+      "polar_64",
+      "CSI"
+    ],
+    "missing_arms": []
+  }
+}

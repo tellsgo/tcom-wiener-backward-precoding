@@ -1,0 +1,12 @@
+{
+  "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/src/experiment.py": "d6c51e0ad3a376a2dd1b19ffbbc5852c59c613580fb6198d3e4cc73526b06e6e",
+  "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/src/g53.py": "c4e8d2e793dbcf872811de8ffdd5e9e1bf0854f712f30e3d93423e691f08d43e",
+  "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/src/g41.py": "c052ced0e1fbf1f3265c8ef661e5b22c1b585b700c7e59a979dc2c1fbc8fd1b2",
+  "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/src/primitives.py": "592396a9cbcf6de15040adef7836c3fb4e3aa6840bc84169316d0bdab348ddaa",
+  "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_103400_g42/src/experiment.py": "faa8453066e99fa200152be9cc34b4c0f02f80b282825d985ec099f0428b8f97",
+  "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/SPEC.md": "c3260168ee7ddf2b4e6aa7d2424da3a87868293bdb26528569ed24f11ca2a09e",
+  "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_103400_g42/SPEC.md": "dc6637e5d091ec4800f256dbb22efd1cafab43a15bb5f8aaf503dc271edb5148",
+  "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/configs/config.json": "ca2a8ff8e7fcce6eed162cc79aaa5ee19118a6b9483417ea50909285026c0377",
+  "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_103400_g42/configs/config.json": "e576b7336482380ad0f061a3a7fbbea28408772004c67674ca16801722bcf9e9",
+  "$WORK/2026-10-19/pbp-tcom/TASK_BRIEF_EXP_T8.md": "cfa4923df7f0e3ef3f06d25cc6e0aad2fca7fbdff34fb754b4d02cb9a3579720"
+}
