@@ -1,0 +1,218 @@
+{
+  "T2.1": {
+    "verdict": "未决",
+    "detail": {
+      "n_cells": 3,
+      "max_abs_spatial_minus_scalar": 0.03628905570053548,
+      "wait_minus_CSI": [
+        0.001916062175088714,
+        0.0018110670955041683,
+        0.0016322974193517577
+      ],
+      "max_G": 0.0
+    },
+    "evidence": [
+      "results/formal/TDL_A/summary.json",
+      "results/formal/TDL_B/summary.json",
+      "results/formal/TDL_C/summary.json"
+    ],
+    "first_stop": null
+  },
+  "T2.2": {
+    "verdict": "在冻结范围内支持",
+    "detail": {
+      "n_eligible": 10,
+      "max_gain": 0.001428876358547361
+    },
+    "evidence": [
+      "results/formal/A_d0.383_a0/summary.json",
+      "results/formal/A_d0.383_a10/summary.json",
+      "results/formal/A_d0.383_a20/summary.json",
+      "results/formal/A_d0.383_a30/summary.json",
+      "results/formal/A_d0.383_a36/summary.json",
+      "results/formal/A_d0.383_a45/summary.json",
+      "results/formal/A_d1.0_a0/summary.json",
+      "results/formal/A_d1.0_a10/summary.json",
+      "results/formal/A_d1.0_a20/summary.json",
+      "results/formal/A_d1.0_a60/summary.json"
+    ],
+    "first_stop": null
+  },
+  "T2.3": {
+    "verdict": "证伪线触发",
+    "detail": {
+      "n_eligible": 2,
+      "min_gain": 0.004062759520320158
+    },
+    "evidence": [
+      "results/formal/A_d1.0_a30/summary.json",
+      "results/formal/A_d1.0_a36/summary.json"
+    ],
+    "first_stop": {
+      "line": "T2.3",
+      "cell": "A_d1.0_a30",
+      "action": "close_falsified",
+      "reason": {
+        "R": 0.31189651499318927,
+        "P": 0.8252910506061965,
+        "gain": 0.004062759520320158
+      },
+      "time_utc": "2026-10-19T00:28:23.264987+00:00"
+    }
+  },
+  "T2.4": {
+    "verdict": "在冻结范围内支持",
+    "detail": {
+      "correlation": {
+        "n_cells": 23,
+        "G_gain": 0.731948923830497,
+        "minus_R_gain": 0.3610288610785559,
+        "G_gain_ci95": [
+          0.4257320993825731,
+          0.77139009050312
+        ],
+        "minus_R_gain_ci95": [
+          0.34557385846389177,
+          0.49505464375292396
+        ]
+      }
+    },
+    "evidence": [
+      "results/formal/A_d0.383_a0/summary.json",
+      "results/formal/A_d0.383_a10/summary.json",
+      "results/formal/A_d0.383_a20/summary.json",
+      "results/formal/A_d0.383_a30/summary.json",
+      "results/formal/A_d0.383_a36/summary.json",
+      "results/formal/A_d0.383_a45/summary.json",
+      "results/formal/A_d0.383_a60/summary.json",
+      "results/formal/A_d1.0_a0/summary.json",
+      "results/formal/A_d1.0_a10/summary.json",
+      "results/formal/A_d1.0_a20/summary.json",
+      "results/formal/A_d1.0_a30/summary.json",
+      "results/formal/A_d1.0_a36/summary.json",
+      "results/formal/A_d1.0_a45/summary.json",
+      "results/formal/A_d1.0_a60/summary.json",
+      "results/formal/CDL_A_3/summary.json",
+      "results/formal/CDL_A_30/summary.json",
+      "results/formal/CDL_B_3/summary.json",
+      "results/formal/CDL_B_30/summary.json",
+      "results/formal/CDL_C_3/summary.json",
+      "results/formal/CDL_C_30/summary.json",
+      "results/formal/TDL_A/summary.json",
+      "results/formal/TDL_B/summary.json",
+      "results/formal/TDL_C/summary.json"
+    ],
+    "first_stop": null
+  },
+  "T2.5": {
+    "verdict": "在冻结范围内支持",
+    "detail": {
+      "n_eligible": 8,
+      "n_hits": 7,
+      "hit_rate": 0.875
+    },
+    "evidence": [
+      "results/formal/A_d0.383_a0/summary.json",
+      "results/formal/A_d0.383_a10/summary.json",
+      "results/formal/A_d0.383_a20/summary.json",
+      "results/formal/A_d0.383_a30/summary.json",
+      "results/formal/A_d0.383_a36/summary.json",
+      "results/formal/A_d0.383_a45/summary.json",
+      "results/formal/A_d0.383_a60/summary.json",
+      "results/formal/A_d1.0_a0/summary.json",
+      "results/formal/A_d1.0_a10/summary.json",
+      "results/formal/A_d1.0_a20/summary.json",
+      "results/formal/A_d1.0_a30/summary.json",
+      "results/formal/A_d1.0_a36/summary.json",
+      "results/formal/A_d1.0_a45/summary.json",
+      "results/formal/A_d1.0_a60/summary.json",
+      "results/formal/CDL_A_3/summary.json",
+      "results/formal/CDL_A_30/summary.json",
+      "results/formal/CDL_B_3/summary.json",
+      "results/formal/CDL_B_30/summary.json",
+      "results/formal/CDL_C_3/summary.json",
+      "results/formal/CDL_C_30/summary.json",
+      "results/formal/TDL_A/summary.json",
+      "results/formal/TDL_B/summary.json",
+      "results/formal/TDL_C/summary.json"
+    ],
+    "first_stop": null
+  },
+  "T2.6": {
+    "verdict": "未检验",
+    "detail": {
+      "n_eligible": 0,
+      "max_eligible_gap": null,
+      "all_CDL": [
+        {
+          "cell": "CDL_A_3",
+          "score": 0.2261205585216683,
+          "P": 0.6456057465446028,
+          "score_over_P": 0.3502455790269927,
+          "lap_accuracy": 0.7147350311279297,
+          "gap": 0.4887852484932923
+        },
+        {
+          "cell": "CDL_A_30",
+          "score": 0.186020992862235,
+          "P": 0.2772454542818956,
+          "score_over_P": 0.6709613809324857,
+          "lap_accuracy": 0.9815750122070312,
+          "gap": 0.011271158368682158
+        },
+        {
+          "cell": "CDL_B_3",
+          "score": 0.14303255400950116,
+          "P": 0.7830946619317122,
+          "score_over_P": 0.18265040098303462,
+          "lap_accuracy": 0.9340267181396484,
+          "gap": 0.14144883325024124
+        },
+        {
+          "cell": "CDL_B_30",
+          "score": 0.030793528515290623,
+          "P": 0.21507831334239152,
+          "score_over_P": 0.14317356332560227,
+          "lap_accuracy": 0.7526340484619141,
+          "gap": 0.4149523920593087
+        },
+        {
+          "cell": "CDL_C_3",
+          "score": 0.14730413949118473,
+          "P": 0.6401913901158554,
+          "score_over_P": 0.23009390904886604,
+          "lap_accuracy": 0.8534679412841797,
+          "gap": 0.27975039183253547
+        },
+        {
+          "cell": "CDL_C_30",
+          "score": 0.017255592440547446,
+          "P": 0.23302350427552387,
+          "score_over_P": 0.07405086664624468,
+          "lap_accuracy": 0.6419639587402344,
+          "gap": 0.5458671176406926
+        }
+      ]
+    },
+    "evidence": [],
+    "first_stop": null
+  },
+  "T2.7": {
+    "verdict": "在冻结范围内支持",
+    "detail": {
+      "n_cells": 7,
+      "max_abs_gain": 0.001428876358547361,
+      "max_gain": 0.001428876358547361
+    },
+    "evidence": [
+      "results/formal/A_d0.383_a0/summary.json",
+      "results/formal/A_d0.383_a10/summary.json",
+      "results/formal/A_d0.383_a20/summary.json",
+      "results/formal/A_d0.383_a30/summary.json",
+      "results/formal/A_d0.383_a36/summary.json",
+      "results/formal/A_d0.383_a45/summary.json",
+      "results/formal/A_d0.383_a60/summary.json"
+    ],
+    "first_stop": null
+  }
+}

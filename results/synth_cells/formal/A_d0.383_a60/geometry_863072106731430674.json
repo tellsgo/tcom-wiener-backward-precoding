@@ -1,0 +1,23 @@
+{
+  "channel": {
+    "R": 0.46102579518755016,
+    "P": 0.9554257827569432,
+    "G": 0.4943999875693931,
+    "lambda_min_C00": 0.03070630037619701,
+    "separability_residual": 0.8684823173975956,
+    "lap_score": 0.8265883500896435,
+    "lap_over_P": 0.8651518150415295,
+    "lap_permutation": [
+      2,
+      0,
+      1
+    ],
+    "procrustes_trace_error": 4.440892098500626e-16,
+    "procrustes_unitarity_error": 8.421395723703887e-16,
+    "rho_real": 0.2922034412448119,
+    "rho_imag": 0.35659771837885146,
+    "near_zero_C10": false
+  },
+  "wait": null,
+  "details": null
+}

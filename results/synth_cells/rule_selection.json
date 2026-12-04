@@ -1,0 +1,287 @@
+[
+  {
+    "cell": "A_d0.383_a0",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.24511349764381596,
+      "procrustes_stat": 0.2451127419188216
+    },
+    "spread": 7.557249943612732e-07,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "A_d0.383_a10",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.2347430951761953,
+      "procrustes_stat": 0.23468840430840282
+    },
+    "spread": 5.46908677924729e-05,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "A_d0.383_a20",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.20674561121713772,
+      "procrustes_stat": 0.2064070196736066
+    },
+    "spread": 0.0003385915435311082,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "A_d0.383_a30",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.17940320167052226,
+      "procrustes_stat": 0.17912014686754585
+    },
+    "spread": 0.0002830548029764124,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "A_d0.383_a36",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.17036665943914797,
+      "procrustes_stat": 0.16996133277449949
+    },
+    "spread": 0.00040532666464848655,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "A_d0.383_a45",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.1655769681002079,
+      "procrustes_stat": 0.1641480917416605
+    },
+    "spread": 0.0014288763585473818,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "A_d0.383_a60",
+    "available": true,
+    "selected": "procrustes_stat",
+    "ces": {
+      "scalar_stat": 0.16619409614388084,
+      "procrustes_stat": 0.1660958184003053
+    },
+    "spread": 9.82777435755422e-05,
+    "eligible": false,
+    "hit": true
+  },
+  {
+    "cell": "A_d1.0_a0",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.2442518218124352,
+      "procrustes_stat": 0.24432529961548605
+    },
+    "spread": 7.347780305083651e-05,
+    "eligible": false,
+    "hit": true
+  },
+  {
+    "cell": "A_d1.0_a10",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.23400586576057925,
+      "procrustes_stat": 0.23395149543628047
+    },
+    "spread": 5.4370324298780304e-05,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "A_d1.0_a20",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.20717929200452778,
+      "procrustes_stat": 0.20601895908185022
+    },
+    "spread": 0.0011603329226775594,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "A_d1.0_a30",
+    "available": true,
+    "selected": "procrustes_stat",
+    "ces": {
+      "scalar_stat": 0.18403157455589458,
+      "procrustes_stat": 0.1799688150355744
+    },
+    "spread": 0.004062759520320175,
+    "eligible": false,
+    "hit": true
+  },
+  {
+    "cell": "A_d1.0_a36",
+    "available": true,
+    "selected": "procrustes_stat",
+    "ces": {
+      "scalar_stat": 0.6260764090763056,
+      "procrustes_stat": 0.16869586403689374
+    },
+    "spread": 0.45738054503941183,
+    "eligible": true,
+    "hit": true
+  },
+  {
+    "cell": "A_d1.0_a45",
+    "available": true,
+    "selected": "procrustes_stat",
+    "ces": {
+      "scalar_stat": 0.16623623141805946,
+      "procrustes_stat": 0.1635119714869842
+    },
+    "spread": 0.0027242599310752513,
+    "eligible": false,
+    "hit": true
+  },
+  {
+    "cell": "A_d1.0_a60",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.1656019038176532,
+      "procrustes_stat": 0.16582065979399196
+    },
+    "spread": 0.00021875597633877475,
+    "eligible": false,
+    "hit": true
+  },
+  {
+    "cell": "CDL_A_3",
+    "available": true,
+    "selected": "procrustes_stat",
+    "ces": {
+      "scalar_stat": 0.5895774532520222,
+      "procrustes_stat": 0.07083982739558628,
+      "wait": 0.14845233013584533
+    },
+    "spread": 0.5187376258564359,
+    "eligible": true,
+    "hit": true
+  },
+  {
+    "cell": "CDL_A_30",
+    "available": true,
+    "selected": "procrustes_stat",
+    "ces": {
+      "scalar_stat": 0.09074694892043825,
+      "procrustes_stat": 0.07246560893265598,
+      "wait": 0.2782276682225102
+    },
+    "spread": 0.20576205928985425,
+    "eligible": true,
+    "hit": true
+  },
+  {
+    "cell": "CDL_B_3",
+    "available": true,
+    "selected": "scalar_stat",
+    "ces": {
+      "scalar_stat": 0.06900955772896561,
+      "procrustes_stat": 0.06822805587271011,
+      "wait": 0.07006307770266573
+    },
+    "spread": 0.0018350218299556242,
+    "eligible": false,
+    "hit": false
+  },
+  {
+    "cell": "CDL_B_30",
+    "available": true,
+    "selected": "procrustes_stat",
+    "ces": {
+      "scalar_stat": 0.09940541373656046,
+      "procrustes_stat": 0.07263966120743062,
+      "wait": 0.09683401188111312
+    },
+    "spread": 0.02676575252912984,
+    "eligible": true,
+    "hit": true
+  },
+  {
+    "cell": "CDL_C_3",
+    "available": true,
+    "selected": "procrustes_stat",
+    "ces": {
+      "scalar_stat": 0.07317552434446563,
+      "procrustes_stat": 0.05620482214803668,
+      "wait": 0.06797163078459925
+    },
+    "spread": 0.016970702196428947,
+    "eligible": false,
+    "hit": true
+  },
+  {
+    "cell": "CDL_C_30",
+    "available": true,
+    "selected": "wait",
+    "ces": {
+      "scalar_stat": 0.0773852728443167,
+      "procrustes_stat": 0.07297232959550211,
+      "wait": 0.10189725532336502
+    },
+    "spread": 0.028924925727862913,
+    "eligible": true,
+    "hit": false
+  },
+  {
+    "cell": "TDL_A",
+    "available": true,
+    "selected": "wait",
+    "ces": {
+      "scalar_stat": 0.6637195351851948,
+      "procrustes_stat": 0.6637195351851948,
+      "wait": 0.08367294835735462
+    },
+    "spread": 0.5800465868278402,
+    "eligible": true,
+    "hit": true
+  },
+  {
+    "cell": "TDL_B",
+    "available": true,
+    "selected": "wait",
+    "ces": {
+      "scalar_stat": 0.6278958361156297,
+      "procrustes_stat": 0.6278958361156299,
+      "wait": 0.08377128316495565
+    },
+    "spread": 0.5441245529506743,
+    "eligible": true,
+    "hit": true
+  },
+  {
+    "cell": "TDL_C",
+    "available": true,
+    "selected": "wait",
+    "ces": {
+      "scalar_stat": 0.6512070460929109,
+      "procrustes_stat": 0.6512070460929109,
+      "wait": 0.08341132322945718
+    },
+    "spread": 0.5677957228634537,
+    "eligible": true,
+    "hit": true
+  }
+]

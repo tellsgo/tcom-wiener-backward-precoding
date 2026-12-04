@@ -1,0 +1,163 @@
+{
+  "A_d0.383_a0": {
+    "passed": true,
+    "csi_accuracy": 0.912841796875,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d0.383_a0/summary.json"
+  },
+  "A_d0.383_a10": {
+    "passed": true,
+    "csi_accuracy": 0.9203033447265625,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d0.383_a10/summary.json"
+  },
+  "A_d0.383_a20": {
+    "passed": true,
+    "csi_accuracy": 0.9339599609375,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d0.383_a20/summary.json"
+  },
+  "A_d0.383_a30": {
+    "passed": true,
+    "csi_accuracy": 0.944580078125,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d0.383_a30/summary.json"
+  },
+  "A_d0.383_a36": {
+    "passed": true,
+    "csi_accuracy": 0.953216552734375,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d0.383_a36/summary.json"
+  },
+  "A_d0.383_a45": {
+    "passed": true,
+    "csi_accuracy": 0.955963134765625,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d0.383_a45/summary.json"
+  },
+  "A_d0.383_a60": {
+    "passed": true,
+    "csi_accuracy": 0.9551544189453125,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d0.383_a60/summary.json"
+  },
+  "A_d1.0_a0": {
+    "passed": true,
+    "csi_accuracy": 0.9133148193359375,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d1.0_a0/summary.json"
+  },
+  "A_d1.0_a10": {
+    "passed": true,
+    "csi_accuracy": 0.9216766357421875,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d1.0_a10/summary.json"
+  },
+  "A_d1.0_a20": {
+    "passed": true,
+    "csi_accuracy": 0.93414306640625,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d1.0_a20/summary.json"
+  },
+  "A_d1.0_a30": {
+    "passed": true,
+    "csi_accuracy": 0.9462738037109375,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d1.0_a30/summary.json"
+  },
+  "A_d1.0_a36": {
+    "passed": true,
+    "csi_accuracy": 0.952789306640625,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d1.0_a36/summary.json"
+  },
+  "A_d1.0_a45": {
+    "passed": true,
+    "csi_accuracy": 0.9558563232421875,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d1.0_a45/summary.json"
+  },
+  "A_d1.0_a60": {
+    "passed": true,
+    "csi_accuracy": 0.956268310546875,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/A_d1.0_a60/summary.json"
+  },
+  "CDL_A_3": {
+    "passed": true,
+    "csi_accuracy": 0.9852733612060547,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/CDL_A_3/summary.json"
+  },
+  "CDL_A_30": {
+    "passed": true,
+    "csi_accuracy": 0.9852733612060547,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/CDL_A_30/summary.json"
+  },
+  "CDL_B_3": {
+    "passed": true,
+    "csi_accuracy": 0.9878044128417969,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/CDL_B_3/summary.json"
+  },
+  "CDL_B_30": {
+    "passed": true,
+    "csi_accuracy": 0.9878044128417969,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/CDL_B_30/summary.json"
+  },
+  "CDL_C_3": {
+    "passed": true,
+    "csi_accuracy": 0.9910678863525391,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/CDL_C_3/summary.json"
+  },
+  "CDL_C_30": {
+    "passed": true,
+    "csi_accuracy": 0.9910678863525391,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/CDL_C_30/summary.json"
+  },
+  "TDL_A": {
+    "passed": true,
+    "csi_accuracy": 0.9846820831298828,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/TDL_A/summary.json"
+  },
+  "TDL_B": {
+    "passed": true,
+    "csi_accuracy": 0.9848995208740234,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/TDL_B/summary.json"
+  },
+  "TDL_C": {
+    "passed": true,
+    "csi_accuracy": 0.9845733642578125,
+    "all_available_arms_ran": true,
+    "missing": [],
+    "evidence": "results/preflight/TDL_C/summary.json"
+  }
+}
