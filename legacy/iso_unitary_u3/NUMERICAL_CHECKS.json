@@ -1,0 +1,49 @@
+{
+  "frozen_files_verified": 17,
+  "row_counts": {
+    "U3": 336,
+    "U4": 144
+  },
+  "analytic_covariance_max_error": 1.3838652777421822e-14,
+  "U2_metrics_max_error": 1.1039169578452857e-11,
+  "wpolar_optimum_max_error": 6.661338147750939e-16,
+  "saved_model_test_CE_max_error": 1.6653345369377348e-16,
+  "primary_statistics_independently_recomputed": true,
+  "budgets_verified": true,
+  "CSI_copy_not_extra_replication": true,
+  "noise_scan_same_calibration_matrices": true,
+  "pinv_lo_vs_pinv64_max_CE_difference": {
+    "broad": 0.7668171598512936,
+    "isotropic": 0.0
+  },
+  "clipping_records": [
+    {
+      "experiment": "U4",
+      "seed": 170500005,
+      "spectrum": "broad",
+      "d": 0.5,
+      "noise": 0.0009,
+      "method": "pinv_lo",
+      "clipped_components": 3
+    },
+    {
+      "experiment": "U4",
+      "seed": 170500005,
+      "spectrum": "broad",
+      "d": 0.5,
+      "noise": 0.01,
+      "method": "pinv_lo",
+      "clipped_components": 3
+    },
+    {
+      "experiment": "U4",
+      "seed": 170500005,
+      "spectrum": "broad",
+      "d": 0.5,
+      "noise": 0.1,
+      "method": "pinv_lo",
+      "clipped_components": 3
+    }
+  ],
+  "frozen_protocol_changed_files": []
+}

@@ -1,0 +1,7 @@
+{
+  "time": "2026-10-15T08:52:04.918282+08:00",
+  "socket": "runs/20261015_084024_unitary/infra/t.sock",
+  "no_live_server": true,
+  "socket_removed": true,
+  "tmux_response": "no server running on runs/20261015_084024_unitary/infra/t.sock\n"
+}

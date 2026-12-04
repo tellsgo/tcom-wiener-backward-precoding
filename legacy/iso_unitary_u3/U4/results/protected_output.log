@@ -1,0 +1,7 @@
+U4 broad 0.5 0.0009 24
+U4 broad 0.5 0.01 48
+U4 broad 0.5 0.1 72
+U4 isotropic 0.3 0.0009 96
+U4 isotropic 0.3 0.01 120
+U4 isotropic 0.3 0.1 144
+DONE U4 1.8859589099884033

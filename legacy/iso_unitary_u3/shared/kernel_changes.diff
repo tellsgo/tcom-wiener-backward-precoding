@@ -1,0 +1,47 @@
+--- prior/learning_core.py
++++ unitary/learning_core.py
+@@ -161,15 +161,15 @@
+     if method=='scalar_est':
+         calpairs=C['scalar_calibration_pairs']; ahat,corr,alpha,calinfo=fit_temporal(world,calpairs,True)
+         calibration_error=float(np.linalg.norm(ahat-true_a)/np.linalg.norm(true_a))
+-    if method=='matrix_est':
+-        calpairs=C['matrix_calibration_pairs']; ahat,corr,alpha,calinfo=fit_temporal(world,calpairs)
+-        sharingbits=18*C['control_bits_per_real']
++    if method in ['matrix_est','shift_zero']:
++        calpairs=0 if method=='shift_zero' else C['matrix_calibration_pairs']; ahat,corr,alpha,calinfo=fit_temporal(world,calpairs)
++        sharingbits=0 if method=='shift_zero' else 18*C['control_bits_per_real']
+         calibration_error=float(np.linalg.norm(ahat-true_a)/np.linalg.norm(true_a))
+     if method=='matrix_oracle':
+         # Sole algorithm arm that may consume true temporal A. Never an instant F oracle.
+         corr=np.linalg.pinv(true_a.conj().T,rcond=C['exact_pseudoinverse_relative_cutoff']); oracle=True
+         calibration_error=0.
+-    physical=method in ['raw','scalar_est','matrix_est','matrix_oracle']
++    physical=method in ['raw','scalar_est','matrix_est','matrix_oracle','shift_zero']
+     csi=method.startswith('csi')
+     scoremethod=method.startswith('score_')
+     if physical:
+@@ -177,7 +177,7 @@
+         if oracle: n=(C['rf_observation_quota']-5*C['matrix_calibration_pairs'])//2
+     elif csi: n=C['rf_observation_quota']//3 if method=='csi_rf_budget' else 4000
+     else: n=C['rf_observation_quota']
+-    gainsbits=16*n if physical else 0
++    gainsbits=16*n if physical and method!='shift_zero' else 0
+     lossbits=16*n if scoremethod else 0
+     gradientbits=64*n if csi else 0
+     costs={'forward_data_observations':n,'reverse_seed_observations':n if physical else 0,
+@@ -228,8 +228,13 @@
+                 seeds=mv(corr,s)
+                 norms=np.linalg.norm(seeds,axis=1)
+                 assert norms.max()<=seed_bound+1e-10
+-                tx=seeds/np.maximum(norms,1e-15)[:,None]
+-                gain,gc=qreal(norms,seed_bound,False); gainclips+=gc
++                if method=='shift_zero':
++                    tx=seeds/seed_bound
++                    gain=np.full(len(ids),seed_bound)
++                else:
++                    tx=seeds/np.maximum(norms,1e-15)[:,None]
++                    gain,gc=qreal(norms,seed_bound,False); gainclips+=gc
++                assert np.max(np.sum(abs(tx)**2,axis=1))<=1+1e-12
+                 reverse_energy+=float(np.sum(abs(tx)**2))
+                 gx=np.zeros((len(ids),2),dtype=complex) if alpha==0 else world.backward(tx,ids)*gain[:,None]/np.conj(alpha)
+             elif csi:

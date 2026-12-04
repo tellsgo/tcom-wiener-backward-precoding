@@ -1,0 +1,12 @@
+{
+  "max_fd_abs": 1.9652468194464312e-10,
+  "score_linear_moment_max_z": 1.520897396410554,
+  "shift_overlap_adjoint_error": 1.4727009067408136e-16,
+  "opposite_shift_error": 1.8866494594704473,
+  "shared_A_Creg_verified": true,
+  "phase_estimator_match": true,
+  "unitary_decode": true,
+  "zero_singular_guards": true,
+  "strict_relative_cutoff": true,
+  "paired_noise_scaling": true
+}

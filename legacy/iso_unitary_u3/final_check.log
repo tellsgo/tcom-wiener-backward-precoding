@@ -1,0 +1,17 @@
+$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_084024_unitary/verify_outputs.py:70: RuntimeWarning: divide by zero encountered in matmul
+  x=inputs@w.T;x=x/np.maximum(1,np.linalg.norm(x,axis=1))[:,None]
+$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_084024_unitary/verify_outputs.py:70: RuntimeWarning: overflow encountered in matmul
+  x=inputs@w.T;x=x/np.maximum(1,np.linalg.norm(x,axis=1))[:,None]
+$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_084024_unitary/verify_outputs.py:70: RuntimeWarning: invalid value encountered in matmul
+  x=inputs@w.T;x=x/np.maximum(1,np.linalg.norm(x,axis=1))[:,None]
+$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_084024_unitary/verify_outputs.py:71: RuntimeWarning: divide by zero encountered in matmul
+  y=np.einsum('bmn,bn->bm',f,x)+nf;logits=np.tanh(abs(y)**2)@rx+bias
+$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_084024_unitary/verify_outputs.py:71: RuntimeWarning: overflow encountered in matmul
+  y=np.einsum('bmn,bn->bm',f,x)+nf;logits=np.tanh(abs(y)**2)@rx+bias
+$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_084024_unitary/verify_outputs.py:71: RuntimeWarning: invalid value encountered in matmul
+  y=np.einsum('bmn,bn->bm',f,x)+nf;logits=np.tanh(abs(y)**2)@rx+bias
+U1 {'state': 'succeeded', 'exit_code': 0, 'finished': 1792025110.1498969} DONE U1 0.046736955642700195
+U2 {'state': 'succeeded', 'exit_code': 0, 'finished': 1792025122.212676} DONE U2 0.5125720500946045
+U3 {'state': 'succeeded', 'exit_code': 0, 'finished': 1792025140.585516} DONE U3 3.863306999206543
+U4 {'state': 'succeeded', 'exit_code': 0, 'finished': 1792025161.382335} DONE U4 1.8859589099884033
+{"passed": true, "numerical_checks": "NUMERICAL_CHECKS.json", "readonly_files_unchanged": 894, "frozen_files_verified": 17, "required_artifacts_present": ["VERDICT.md", "MATH_U1.md", "U2_table.csv", "DEVIATIONS.md", "BUDGET_LEDGER.csv", "TEACHING_ANCHOR.md", "SESSION_START.md", "figures/U3.png", "figures/U4.png", "figures/plot.py", "figures/U3_data.csv", "figures/U4_data.csv"], "all_jobs_exit_zero": true, "sessions_and_processes_reclaimed": true, "scope": "Fixed nine-geometry U2, 336 U3 and 144 U4 runs; no added rescue experiments", "verified_at": "2026-10-15T08:52:05.524569+08:00"}

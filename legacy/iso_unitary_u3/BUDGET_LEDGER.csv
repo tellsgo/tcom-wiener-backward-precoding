@@ -1,0 +1,976 @@
+experiment,layer,seed,spectrum,d,noise_variance,method,oracle,temporal_pairs,calibration_RF,current_CSI_pilot_RF,forward_training_RF,reverse_training_RF,total_RF,channel_sharing_bits,correction_sharing_bits,norm_bits,gradient_bits,total_bits,training_examples,test_forward_evaluations,shared_pilot_group,note
+U3,training,170300000,isotropic,0.38,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300000/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.38,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.38,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.38,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300000/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.38,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300000/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.38,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.38,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300000/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.38,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300001/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.38,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.38,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.38,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300001/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.38,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300001/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.38,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.38,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300001/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.38,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300002/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.38,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.38,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.38,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300002/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.38,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300002/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.38,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.38,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300002/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.38,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300003/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.38,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.38,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.38,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300003/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.38,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300003/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.38,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.38,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300003/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.38,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300004/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.38,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.38,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.38,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300004/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.38,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300004/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.38,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.38,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300004/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.38,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300005/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.38,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.38,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.38,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300005/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.38,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300005/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.38,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.38,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300005/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.38,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300006/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.38,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.38,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.38,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300006/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.38,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300006/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.38,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.38,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300006/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.38,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300007/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.38,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.38,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.38,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300007/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.38,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300007/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.38,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.38,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300007/isotropic/0.38,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.4,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300000/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.4,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.4,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.4,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300000/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.4,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300000/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.4,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.4,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300000/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.4,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300001/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.4,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.4,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.4,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300001/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.4,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300001/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.4,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.4,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300001/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.4,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300002/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.4,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.4,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.4,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300002/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.4,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300002/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.4,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.4,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300002/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.4,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300003/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.4,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.4,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.4,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300003/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.4,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300003/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.4,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.4,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300003/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.4,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300004/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.4,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.4,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.4,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300004/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.4,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300004/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.4,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.4,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300004/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.4,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300005/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.4,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.4,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.4,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300005/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.4,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300005/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.4,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.4,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300005/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.4,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300006/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.4,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.4,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.4,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300006/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.4,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300006/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.4,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.4,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300006/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.4,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300007/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.4,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.4,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.4,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300007/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.4,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300007/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.4,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.4,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300007/isotropic/0.4,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.42,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300000/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.42,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.42,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.42,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300000/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.42,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300000/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.42,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.42,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300000/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.42,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300001/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.42,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.42,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.42,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300001/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.42,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300001/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.42,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.42,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300001/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.42,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300002/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.42,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.42,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.42,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300002/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.42,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300002/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.42,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.42,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300002/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.42,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300003/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.42,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.42,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.42,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300003/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.42,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300003/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.42,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.42,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300003/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.42,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300004/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.42,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.42,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.42,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300004/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.42,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300004/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.42,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.42,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300004/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.42,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300005/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.42,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.42,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.42,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300005/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.42,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300005/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.42,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.42,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300005/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.42,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300006/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.42,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.42,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.42,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300006/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.42,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300006/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.42,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.42,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300006/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.42,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300007/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.42,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.42,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.42,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300007/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.42,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300007/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.42,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.42,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300007/isotropic/0.42,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.5,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300000/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.5,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.5,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300000/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.5,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300000/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.5,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300000/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.5,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300001/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.5,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.5,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300001/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.5,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300001/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.5,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300001/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.5,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300002/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.5,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.5,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300002/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.5,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300002/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.5,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300002/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.5,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300003/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.5,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.5,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300003/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.5,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300003/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.5,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300003/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.5,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300004/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.5,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.5,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300004/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.5,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300004/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.5,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300004/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.5,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300005/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.5,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.5,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300005/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.5,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300005/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.5,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300005/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.5,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300006/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.5,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.5,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300006/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.5,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300006/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.5,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300006/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.5,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300007/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.5,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.5,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300007/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.5,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300007/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.5,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300007/isotropic/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.55,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300000/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.55,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.55,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.55,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300000/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.55,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300000/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.55,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.55,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300000/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.55,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300001/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.55,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.55,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.55,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300001/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.55,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300001/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.55,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.55,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300001/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.55,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300002/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.55,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.55,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.55,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300002/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.55,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300002/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.55,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.55,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300002/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.55,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300003/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.55,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.55,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.55,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300003/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.55,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300003/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.55,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.55,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300003/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.55,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300004/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.55,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.55,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.55,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300004/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.55,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300004/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.55,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.55,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300004/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.55,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300005/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.55,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.55,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.55,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300005/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.55,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300005/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.55,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.55,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300005/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.55,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300006/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.55,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.55,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.55,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300006/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.55,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300006/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.55,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.55,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300006/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.55,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300007/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.55,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.55,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.55,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300007/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.55,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300007/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.55,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.55,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300007/isotropic/0.55,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.7,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300000/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.7,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.7,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.7,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300000/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.7,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300000/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.7,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300000/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300000,isotropic,0.7,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300000/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.7,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300001/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.7,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.7,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.7,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300001/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.7,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300001/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.7,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300001/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300001,isotropic,0.7,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300001/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.7,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300002/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.7,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.7,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.7,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300002/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.7,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300002/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.7,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300002/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300002,isotropic,0.7,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300002/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.7,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300003/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.7,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.7,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.7,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300003/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.7,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300003/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.7,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300003/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300003,isotropic,0.7,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300003/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.7,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300004/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.7,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.7,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.7,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300004/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.7,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300004/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.7,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300004/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300004,isotropic,0.7,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300004/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.7,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300005/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.7,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.7,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.7,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300005/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.7,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300005/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.7,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300005/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300005,isotropic,0.7,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300005/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.7,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300006/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.7,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.7,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.7,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300006/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.7,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300006/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.7,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300006/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300006,isotropic,0.7,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300006/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.7,0.0009,phase_64,False,64,320,0,3840,3840,8000,12288,0,61440,0,73728,3840,8192,U3/170300007/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.7,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.7,0.0009,wpolar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.7,0.0009,diagu_64,False,64,320,0,3840,3840,8000,12288,48,61440,0,73776,3840,8192,U3/170300007/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.7,0.0009,shift,False,0,0,0,3840,3840,7680,0,0,0,0,0,3840,8192,U3/170300007/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.7,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U3/170300007/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U3,training,170300007,isotropic,0.7,0.0009,CSI,False,0,0,5332,2666,0,7998,0,0,0,170624,170624,2666,8192,U3/170300007/isotropic/0.7,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,broad,0.5,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,broad,0.5,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,broad,0.5,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,broad,0.5,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,broad,0.5,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,broad,0.5,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,broad,0.5,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,broad,0.5,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/broad/0.5,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.0009,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.0009,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.0009,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.01,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.01,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.01,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500000,isotropic,0.3,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500000/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500001,isotropic,0.3,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500001/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500002,isotropic,0.3,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500002/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500003,isotropic,0.3,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500003/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500004,isotropic,0.3,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500004/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500005,isotropic,0.3,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500005/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500006,isotropic,0.3,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500006/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.1,polar_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.1,pinv_64,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U4,training,170500007,isotropic,0.3,0.1,pinv_lo,False,64,320,0,3840,3840,8000,12288,288,61440,0,74016,3840,8192,U4/170500007/isotropic/0.3,Per-arm deployment accounting; simulated pilots reused for paired comparisons
+U2,exact_oracle,,isotropic,0.3,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.3,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.3,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.3,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,isotropic,0.3,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.3,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,isotropic,0.3,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,isotropic,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,exact_oracle,,isotropic,0.38274,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.38274,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.38274,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.38274,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,isotropic,0.38274,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.38274,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,isotropic,0.38274,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,isotropic,0.38274,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.38274,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.38274,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.38274,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.38274,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.38274,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.38274,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.38274,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.38274,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.38274,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.38274,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.38274,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.38274,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.38274,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.38274,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.38274,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.38274,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.38274,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.38274,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.38274,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.38274,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.38274,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.38274,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.38274,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.38274,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.38274,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.38274,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.38274,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.38274,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.38274,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.38274,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.38274,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.38274,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.38274,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.38274,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.38274,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.38274,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.38274,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.38274,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.38274,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.38274,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.38274,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.38274,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.38274,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.38274,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.38274,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.38274,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.38274,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.38274,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,exact_oracle,,isotropic,0.4,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.4,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.4,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.4,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,isotropic,0.4,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.4,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,isotropic,0.4,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,isotropic,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,exact_oracle,,isotropic,0.42,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.42,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.42,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.42,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,isotropic,0.42,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.42,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,isotropic,0.42,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,isotropic,0.42,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.42,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.42,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.42,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.42,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.42,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.42,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.42,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.42,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.42,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.42,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.42,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.42,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.42,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.42,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.42,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.42,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.42,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.42,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.42,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.42,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.42,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.42,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.42,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.42,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.42,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.42,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.42,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.42,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.42,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.42,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.42,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.42,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.42,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.42,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.42,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.42,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.42,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.42,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.42,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.42,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.42,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.42,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.42,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.42,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.42,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.42,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.42,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.42,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,exact_oracle,,isotropic,0.5,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.5,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.5,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.5,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,isotropic,0.5,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.5,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,isotropic,0.5,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,isotropic,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,exact_oracle,,isotropic,0.55,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.55,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.55,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.55,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,isotropic,0.55,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,isotropic,0.55,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,isotropic,0.55,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,isotropic,0.55,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.55,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.55,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.55,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.55,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,isotropic,0.55,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.55,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.55,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.55,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.55,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.55,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,isotropic,0.55,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.55,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.55,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.55,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.55,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.55,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,isotropic,0.55,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.55,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.55,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.55,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.55,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.55,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,isotropic,0.55,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.55,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.55,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.55,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.55,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.55,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,isotropic,0.55,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.55,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.55,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.55,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.55,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.55,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,isotropic,0.55,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.55,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.55,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.55,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.55,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.55,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,isotropic,0.55,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.55,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.55,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.55,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.55,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.55,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,isotropic,0.55,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/isotropic/0.55,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,exact_oracle,,broad,0.3,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,broad,0.3,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,broad,0.3,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,broad,0.3,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,broad,0.3,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,broad,0.3,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,broad,0.3,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,broad,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.3,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.3,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.3,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.3,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.3,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.3,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/broad/0.3,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,exact_oracle,,broad,0.5,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,broad,0.5,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,broad,0.5,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,broad,0.5,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,broad,0.5,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,broad,0.5,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,broad,0.5,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,broad,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,broad,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,broad,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,broad,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,broad,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,broad,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,broad,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,broad,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.5,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.5,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.5,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.5,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.5,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,broad,0.5,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/broad/0.5,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,exact_oracle,,k50,0.4,,polar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,k50,0.4,,wpolar,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,k50,0.4,,diagu,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,k50,0.4,,shift,False,0,0,,,,,0,0,,,0,,,,Geometry-only operator; no training in U2
+U2,exact_oracle,,k50,0.4,,phase,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,exact_oracle,,k50,0.4,,pinv,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,ideal_diagnostic,,k50,0.4,,ideal_CSI,True,,,,,,,,,,,,,,,"Exact-statistic diagnostic; cost NA, not zero-cost deployment"
+U2,estimated64,170100000,k50,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,k50,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,k50,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100000/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,k50,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100000/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,k50,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100000/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100000,k50,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100000/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,k50,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,k50,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,k50,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100001/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,k50,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100001/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,k50,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100001/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100001,k50,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100001/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,k50,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,k50,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,k50,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100002/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,k50,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100002/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,k50,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100002/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100002,k50,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100002/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,k50,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,k50,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,k50,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100003/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,k50,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100003/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,k50,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100003/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100003,k50,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100003/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,k50,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,k50,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,k50,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100004/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,k50,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100004/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,k50,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100004/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100004,k50,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100004/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,k50,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,k50,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,k50,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100005/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,k50,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100005/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,k50,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100005/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100005,k50,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100005/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,k50,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,k50,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,k50,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100006/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,k50,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100006/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,k50,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100006/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100006,k50,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100006/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,k50,0.4,,polar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,k50,0.4,,wpolar_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,k50,0.4,,diagu_64,False,64,320,,,,320,12288,48,,,12336,,,U2/170100007/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,k50,0.4,,shift,False,0,0,,,,0,0,0,,,0,,,U2/170100007/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,k50,0.4,,phase_64,False,64,320,,,,320,12288,0,,,12288,,,U2/170100007/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods
+U2,estimated64,170100007,k50,0.4,,pinv_64,False,64,320,,,,320,12288,288,,,12576,,,U2/170100007/k50/0.4,Operator evaluation only; same 64-pair realization shared across fitted methods

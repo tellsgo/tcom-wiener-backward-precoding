@@ -1,0 +1,22 @@
+{
+  "freeze_time": "2026-10-15T08:45:09.436262+08:00",
+  "hashes": {
+    "SPEC.md": "97679bd14cf83046440990c995dff7d531dfc2c226a715b3ffd7a680e2e7701a",
+    "MATH_U1.md": "2fc68975d3803b528710447166aa92929cc8cedffd52a35d2c0f06ac33e17288",
+    "shared/src/unitary.py": "7e90690ed0978793486c997289efb9e4ac06dfbbd09c7dfaabc0768591867096",
+    "shared/src/learning_core.py": "68ed2ae46727fe3b02f109c5086db28ba9aab5eeecacee008b6ed54028073247",
+    "shared/src/geometry_core.py": "fec3c0be1dd10e5b840a489cade37dca92d1fa4e043e397d835406024413515a",
+    "shared/src/experiment.py": "5c0cec504501dff59e8bb219fadeb0c9b548dd0522a8ff4ca8ff215f6e8ad7ca",
+    "shared/src/run_learning.py": "044ca06c093ae8df81b2212754ed9969ce2a045eb202d637aa171b7809642d92",
+    "shared/configs/config.json": "bae40a4fe67af31caff13f698833bdb8cb7162a61ef49333af37c5f3beaf0b92",
+    "U1/SPEC.md": "65ee1836f1c7e822dac7f96dccbb416197798cc8608b8f2c1e8fe63ae54e5b15",
+    "U3/SPEC.md": "9fa078b71b7d7091a83c96a8fd7afaae4e0c0870e012cc0964f06b21547c01e6",
+    "U4/SPEC.md": "a29750025951a2f3bc36b9d6fdef3c2b397d6caa1edb69c9a31c9d1e8653eaca",
+    "U2/SPEC.md": "4a72dc239ef6387a7a519055b1c8aa822ba680e59757a17ff022f81ab1da5e1b",
+    "U1/src/launch.py": "2ae0d0ab67c67e922722956d0bce2e485ffffe7a076c5f4f3748133fc8b39c4f",
+    "U3/src/launch.py": "999b18ce6a44e615aa1d7ea1ae55f0e58863c561790e69c5033b8ad018a4c456",
+    "U4/src/launch.py": "83d02f847a850e0f8bcf5d07666073574dd2b434d6c3de74c6492f3406b1eda9",
+    "U2/src/launch.py": "cc4de421674b76d731d134233637971ad87353a2a775803392701771079aeee1",
+    "infra/gtask.py": "329caea4ff15e8241ad86e58c4bee287080a16391368d1491a0694cb865cd7d4"
+  }
+}
