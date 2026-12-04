@@ -42,3 +42,5 @@ Code: Apache-2.0 (see `LICENSE`). CIFAR-10 keeps its own terms.
 ## Citation
 
 arXiv:2610.23137 (https://arxiv.org/abs/2610.23137). Journal reference to be added.
+
+Code archive (v1.0): https://doi.org/10.5281/zenodo.24808286. All versions: https://doi.org/10.5281/zenodo.24808285.
