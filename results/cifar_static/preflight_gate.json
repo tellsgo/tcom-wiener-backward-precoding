@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "reason": "All six CSI >=85%; all 30 preflight runs complete",
+  "seeds": [
+    51024001,
+    51024002
+  ]
+}

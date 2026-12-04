@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "channel_checks": [
+    {
+      "cell": "TDL",
+      "empirical_C00_relative_error": 0.007046884496501438,
+      "empirical_C10_error_over_C00": 0.009332261418910505,
+      "joint_min_eigenvalue": 0.5802775013915624,
+      "polar_objective_error": 0.0
+    },
+    {
+      "cell": "CDL_A_3",
+      "empirical_C00_relative_error": 0.022936524483110794,
+      "empirical_C10_error_over_C00": 0.022807866000271623,
+      "joint_min_eigenvalue": 0.0999981536262729,
+      "polar_objective_error": 0.0
+    },
+    {
+      "cell": "CDL_B_30",
+      "empirical_C00_relative_error": 0.008634865077437963,
+      "empirical_C10_error_over_C00": 0.006391309009669883,
+      "joint_min_eigenvalue": 0.3852602570468361,
+      "polar_objective_error": 1.1102230246251565e-16
+    }
+  ],
+  "ota_ideal_and_corrected_checked": true
+}

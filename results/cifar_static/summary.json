@@ -1,0 +1,800 @@
+{
+  "cells": {
+    "TDL": {
+      "means": {
+        "none": 14.21,
+        "phase_stat": 15.75,
+        "unitary_stat": 15.6975,
+        "wait": 86.10249999999999,
+        "CSI": 93.72500000000001
+      },
+      "differences_pp": {
+        "none minus phase_stat": {
+          "mean": -1.5399999999999996,
+          "ci95": [
+            -4.949999999999999,
+            2.455000000000001
+          ],
+          "per_seed": [
+            4.350000000000001,
+            -1.0200000000000014,
+            -3.2300000000000004,
+            -6.259999999999998
+          ]
+        },
+        "none minus unitary_stat": {
+          "mean": -1.4874999999999998,
+          "ci95": [
+            -3.8200000000000003,
+            0.8450000000000006
+          ],
+          "per_seed": [
+            1.1700000000000017,
+            -4.08,
+            0.5199999999999996,
+            -3.5600000000000005
+          ]
+        },
+        "none minus wait": {
+          "mean": -71.8925,
+          "ci95": [
+            -74.19,
+            -69.595
+          ],
+          "per_seed": [
+            -68.63,
+            -70.56,
+            -73.64999999999999,
+            -74.73
+          ]
+        },
+        "none minus CSI": {
+          "mean": -79.515,
+          "ci95": [
+            -81.525,
+            -77.50500000000001
+          ],
+          "per_seed": [
+            -76.36000000000001,
+            -78.65,
+            -81.04,
+            -82.01
+          ]
+        },
+        "phase_stat minus unitary_stat": {
+          "mean": 0.05249999999999977,
+          "ci95": [
+            -3.119999999999999,
+            3.2249999999999988
+          ],
+          "per_seed": [
+            -3.1799999999999997,
+            -3.0599999999999987,
+            3.75,
+            2.6999999999999975
+          ]
+        },
+        "phase_stat minus wait": {
+          "mean": -70.35249999999999,
+          "ci95": [
+            -72.12,
+            -68.9575
+          ],
+          "per_seed": [
+            -72.98,
+            -69.53999999999999,
+            -70.41999999999999,
+            -68.47
+          ]
+        },
+        "phase_stat minus CSI": {
+          "mean": -77.975,
+          "ci95": [
+            -79.94,
+            -76.265
+          ],
+          "per_seed": [
+            -80.71000000000001,
+            -77.63,
+            -77.81,
+            -75.75
+          ]
+        },
+        "unitary_stat minus wait": {
+          "mean": -70.405,
+          "ci95": [
+            -73.07749999999999,
+            -67.6525
+          ],
+          "per_seed": [
+            -69.80000000000001,
+            -66.48,
+            -74.16999999999999,
+            -71.17
+          ]
+        },
+        "unitary_stat minus CSI": {
+          "mean": -78.0275,
+          "ci95": [
+            -80.55250000000001,
+            -75.54
+          ],
+          "per_seed": [
+            -77.53,
+            -74.57000000000001,
+            -81.56,
+            -78.45
+          ]
+        },
+        "wait minus CSI": {
+          "mean": -7.622500000000006,
+          "ci95": [
+            -7.915000000000006,
+            -7.335000000000008
+          ],
+          "per_seed": [
+            -7.730000000000004,
+            -8.090000000000003,
+            -7.390000000000015,
+            -7.280000000000001
+          ]
+        }
+      },
+      "sources": {
+        "none": [
+          "results/formal/TDL_51024101_none.json",
+          "results/formal/TDL_51024102_none.json",
+          "results/formal/TDL_51024103_none.json",
+          "results/formal/TDL_51024104_none.json"
+        ],
+        "phase_stat": [
+          "results/formal/TDL_51024101_phase_stat.json",
+          "results/formal/TDL_51024102_phase_stat.json",
+          "results/formal/TDL_51024103_phase_stat.json",
+          "results/formal/TDL_51024104_phase_stat.json"
+        ],
+        "unitary_stat": [
+          "results/formal/TDL_51024101_unitary_stat.json",
+          "results/formal/TDL_51024102_unitary_stat.json",
+          "results/formal/TDL_51024103_unitary_stat.json",
+          "results/formal/TDL_51024104_unitary_stat.json"
+        ],
+        "wait": [
+          "results/formal/TDL_51024101_wait.json",
+          "results/formal/TDL_51024102_wait.json",
+          "results/formal/TDL_51024103_wait.json",
+          "results/formal/TDL_51024104_wait.json"
+        ],
+        "CSI": [
+          "results/formal/TDL_51024101_CSI.json",
+          "results/formal/TDL_51024102_CSI.json",
+          "results/formal/TDL_51024103_CSI.json",
+          "results/formal/TDL_51024104_CSI.json"
+        ]
+      },
+      "epochs": {
+        "none": {
+          "epoch80": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "epoch90": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "phase_stat": {
+          "epoch80": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "epoch90": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "unitary_stat": {
+          "epoch80": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "epoch90": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "wait": {
+          "epoch80": [
+            29,
+            31,
+            29,
+            29
+          ],
+          "epoch90": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "CSI": {
+          "epoch80": [
+            6,
+            7,
+            8,
+            7
+          ],
+          "epoch90": [
+            28,
+            26,
+            28,
+            27
+          ]
+        }
+      },
+      "R": 0.0,
+      "P": 0.0,
+      "selected": "wait",
+      "selection_gap_pp": 0.0,
+      "rule_success": true
+    },
+    "CDL_A_3": {
+      "means": {
+        "none": 91.9025,
+        "phase_stat": 91.01750000000001,
+        "unitary_stat": 92.73750000000001,
+        "wait": 92.72500000000001,
+        "CSI": 93.91499999999999
+      },
+      "differences_pp": {
+        "none minus phase_stat": {
+          "mean": 0.8850000000000016,
+          "ci95": [
+            0.6799999999999997,
+            1.0900000000000034
+          ],
+          "per_seed": [
+            1.1700000000000017,
+            0.7800000000000011,
+            1.0100000000000051,
+            0.5799999999999983
+          ]
+        },
+        "none minus unitary_stat": {
+          "mean": -0.8350000000000009,
+          "ci95": [
+            -1.0925000000000047,
+            -0.6575000000000024
+          ],
+          "per_seed": [
+            -0.769999999999996,
+            -0.6200000000000045,
+            -0.7399999999999949,
+            -1.210000000000008
+          ]
+        },
+        "none minus wait": {
+          "mean": -0.8225000000000016,
+          "ci95": [
+            -0.980000000000004,
+            -0.6199999999999939
+          ],
+          "per_seed": [
+            -1.0100000000000051,
+            -0.9500000000000028,
+            -0.5099999999999909,
+            -0.8200000000000074
+          ]
+        },
+        "none minus CSI": {
+          "mean": -2.0124999999999993,
+          "ci95": [
+            -2.1300000000000026,
+            -1.8900000000000006
+          ],
+          "per_seed": [
+            -2.1299999999999955,
+            -1.8100000000000023,
+            -1.9799999999999898,
+            -2.1300000000000097
+          ]
+        },
+        "phase_stat minus unitary_stat": {
+          "mean": -1.7200000000000024,
+          "ci95": [
+            -1.8924999999999983,
+            -1.4975000000000058
+          ],
+          "per_seed": [
+            -1.9399999999999977,
+            -1.4000000000000057,
+            -1.75,
+            -1.7900000000000063
+          ]
+        },
+        "phase_stat minus wait": {
+          "mean": -1.7075000000000031,
+          "ci95": [
+            -2.015000000000004,
+            -1.4600000000000009
+          ],
+          "per_seed": [
+            -2.180000000000007,
+            -1.730000000000004,
+            -1.519999999999996,
+            -1.4000000000000057
+          ]
+        },
+        "phase_stat minus CSI": {
+          "mean": -2.897500000000001,
+          "ci95": [
+            -3.1525,
+            -2.6500000000000057
+          ],
+          "per_seed": [
+            -3.299999999999997,
+            -2.5900000000000034,
+            -2.989999999999995,
+            -2.710000000000008
+          ]
+        },
+        "unitary_stat minus wait": {
+          "mean": 0.01249999999999929,
+          "ci95": [
+            -0.2850000000000037,
+            0.3100000000000023
+          ],
+          "per_seed": [
+            -0.2400000000000091,
+            -0.3299999999999983,
+            0.23000000000000398,
+            0.39000000000000057
+          ]
+        },
+        "unitary_stat minus CSI": {
+          "mean": -1.1774999999999984,
+          "ci95": [
+            -1.317499999999999,
+            -1.0
+          ],
+          "per_seed": [
+            -1.3599999999999994,
+            -1.1899999999999977,
+            -1.2399999999999949,
+            -0.9200000000000017
+          ]
+        },
+        "wait minus CSI": {
+          "mean": -1.1899999999999977,
+          "ci95": [
+            -1.3900000000000006,
+            -0.9725000000000001
+          ],
+          "per_seed": [
+            -1.1199999999999903,
+            -0.8599999999999994,
+            -1.4699999999999989,
+            -1.3100000000000023
+          ]
+        }
+      },
+      "sources": {
+        "none": [
+          "results/formal/CDL_A_3_51024101_none.json",
+          "results/formal/CDL_A_3_51024102_none.json",
+          "results/formal/CDL_A_3_51024103_none.json",
+          "results/formal/CDL_A_3_51024104_none.json"
+        ],
+        "phase_stat": [
+          "results/formal/CDL_A_3_51024101_phase_stat.json",
+          "results/formal/CDL_A_3_51024102_phase_stat.json",
+          "results/formal/CDL_A_3_51024103_phase_stat.json",
+          "results/formal/CDL_A_3_51024104_phase_stat.json"
+        ],
+        "unitary_stat": [
+          "results/formal/CDL_A_3_51024101_unitary_stat.json",
+          "results/formal/CDL_A_3_51024102_unitary_stat.json",
+          "results/formal/CDL_A_3_51024103_unitary_stat.json",
+          "results/formal/CDL_A_3_51024104_unitary_stat.json"
+        ],
+        "wait": [
+          "results/formal/CDL_A_3_51024101_wait.json",
+          "results/formal/CDL_A_3_51024102_wait.json",
+          "results/formal/CDL_A_3_51024103_wait.json",
+          "results/formal/CDL_A_3_51024104_wait.json"
+        ],
+        "CSI": [
+          "results/formal/CDL_A_3_51024101_CSI.json",
+          "results/formal/CDL_A_3_51024102_CSI.json",
+          "results/formal/CDL_A_3_51024103_CSI.json",
+          "results/formal/CDL_A_3_51024104_CSI.json"
+        ]
+      },
+      "epochs": {
+        "none": {
+          "epoch80": [
+            18,
+            15,
+            16,
+            19
+          ],
+          "epoch90": [
+            35,
+            34,
+            34,
+            35
+          ]
+        },
+        "phase_stat": {
+          "epoch80": [
+            19,
+            18,
+            19,
+            16
+          ],
+          "epoch90": [
+            37,
+            36,
+            36,
+            35
+          ]
+        },
+        "unitary_stat": {
+          "epoch80": [
+            13,
+            11,
+            12,
+            13
+          ],
+          "epoch90": [
+            31,
+            30,
+            31,
+            33
+          ]
+        },
+        "wait": {
+          "epoch80": [
+            13,
+            9,
+            14,
+            10
+          ],
+          "epoch90": [
+            31,
+            32,
+            33,
+            29
+          ]
+        },
+        "CSI": {
+          "epoch80": [
+            7,
+            6,
+            6,
+            8
+          ],
+          "epoch90": [
+            26,
+            27,
+            28,
+            26
+          ]
+        }
+      },
+      "R": 0.24940750230341602,
+      "P": 0.6455331547840303,
+      "selected": "unitary_stat",
+      "selection_gap_pp": 0.0,
+      "rule_success": true
+    },
+    "CDL_B_30": {
+      "means": {
+        "none": 21.6875,
+        "phase_stat": 60.11,
+        "unitary_stat": 80.03999999999999,
+        "wait": 64.92,
+        "CSI": 93.8725
+      },
+      "differences_pp": {
+        "none minus phase_stat": {
+          "mean": -38.4225,
+          "ci95": [
+            -46.995000000000005,
+            -28.1125
+          ],
+          "per_seed": [
+            -37.620000000000005,
+            -47.78,
+            -22.08,
+            -46.21000000000001
+          ]
+        },
+        "none minus unitary_stat": {
+          "mean": -58.35249999999999,
+          "ci95": [
+            -63.595000000000006,
+            -51.24499999999999
+          ],
+          "per_seed": [
+            -62.9,
+            -58.86,
+            -47.35999999999999,
+            -64.29
+          ]
+        },
+        "none minus wait": {
+          "mean": -43.2325,
+          "ci95": [
+            -50.760000000000005,
+            -35.705
+          ],
+          "per_seed": [
+            -33.89,
+            -49.730000000000004,
+            -37.519999999999996,
+            -51.790000000000006
+          ]
+        },
+        "none minus CSI": {
+          "mean": -72.185,
+          "ci95": [
+            -74.46000000000001,
+            -69.91
+          ],
+          "per_seed": [
+            -74.52000000000001,
+            -70.23,
+            -69.59,
+            -74.4
+          ]
+        },
+        "phase_stat minus unitary_stat": {
+          "mean": -19.929999999999996,
+          "ci95": [
+            -25.279999999999994,
+            -14.579999999999998
+          ],
+          "per_seed": [
+            -25.279999999999994,
+            -11.079999999999998,
+            -25.279999999999994,
+            -18.08
+          ]
+        },
+        "phase_stat minus wait": {
+          "mean": -4.809999999999999,
+          "ci95": [
+            -12.067499999999999,
+            1.4025000000000034
+          ],
+          "per_seed": [
+            3.730000000000004,
+            -1.9500000000000028,
+            -15.439999999999998,
+            -5.579999999999998
+          ]
+        },
+        "phase_stat minus CSI": {
+          "mean": -33.7625,
+          "ci95": [
+            -42.68,
+            -25.32
+          ],
+          "per_seed": [
+            -36.9,
+            -22.450000000000003,
+            -47.51,
+            -28.189999999999998
+          ]
+        },
+        "unitary_stat minus wait": {
+          "mean": 15.119999999999997,
+          "ci95": [
+            9.484999999999996,
+            24.217499999999994
+          ],
+          "per_seed": [
+            29.009999999999998,
+            9.129999999999995,
+            9.839999999999996,
+            12.5
+          ]
+        },
+        "unitary_stat minus CSI": {
+          "mean": -13.832500000000003,
+          "ci95": [
+            -19.515000000000004,
+            -10.4875
+          ],
+          "per_seed": [
+            -11.620000000000005,
+            -11.370000000000005,
+            -22.230000000000004,
+            -10.11
+          ]
+        },
+        "wait minus CSI": {
+          "mean": -28.9525,
+          "ci95": [
+            -36.35,
+            -21.555
+          ],
+          "per_seed": [
+            -40.63,
+            -20.5,
+            -32.07,
+            -22.61
+          ]
+        }
+      },
+      "sources": {
+        "none": [
+          "results/formal/CDL_B_30_51024101_none.json",
+          "results/formal/CDL_B_30_51024102_none.json",
+          "results/formal/CDL_B_30_51024103_none.json",
+          "results/formal/CDL_B_30_51024104_none.json"
+        ],
+        "phase_stat": [
+          "results/formal/CDL_B_30_51024101_phase_stat.json",
+          "results/formal/CDL_B_30_51024102_phase_stat.json",
+          "results/formal/CDL_B_30_51024103_phase_stat.json",
+          "results/formal/CDL_B_30_51024104_phase_stat.json"
+        ],
+        "unitary_stat": [
+          "results/formal/CDL_B_30_51024101_unitary_stat.json",
+          "results/formal/CDL_B_30_51024102_unitary_stat.json",
+          "results/formal/CDL_B_30_51024103_unitary_stat.json",
+          "results/formal/CDL_B_30_51024104_unitary_stat.json"
+        ],
+        "wait": [
+          "results/formal/CDL_B_30_51024101_wait.json",
+          "results/formal/CDL_B_30_51024102_wait.json",
+          "results/formal/CDL_B_30_51024103_wait.json",
+          "results/formal/CDL_B_30_51024104_wait.json"
+        ],
+        "CSI": [
+          "results/formal/CDL_B_30_51024101_CSI.json",
+          "results/formal/CDL_B_30_51024102_CSI.json",
+          "results/formal/CDL_B_30_51024103_CSI.json",
+          "results/formal/CDL_B_30_51024104_CSI.json"
+        ]
+      },
+      "epochs": {
+        "none": {
+          "epoch80": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "epoch90": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "phase_stat": {
+          "epoch80": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "epoch90": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "unitary_stat": {
+          "epoch80": [
+            35,
+            35,
+            null,
+            32
+          ],
+          "epoch90": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "wait": {
+          "epoch80": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "epoch90": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "CSI": {
+          "epoch80": [
+            7,
+            7,
+            6,
+            8
+          ],
+          "epoch90": [
+            25,
+            25,
+            26,
+            28
+          ]
+        }
+      },
+      "R": 0.1044392719145796,
+      "P": 0.22166638059772453,
+      "selected": "unitary_stat",
+      "selection_gap_pp": 0.0,
+      "rule_success": true
+    }
+  },
+  "decisions": {
+    "T5.1": {
+      "verdict": "\u89e6\u53d1\u8bc1\u4f2a\u7ebf",
+      "cell": "TDL",
+      "means": {
+        "none": 14.21,
+        "phase_stat": 15.75,
+        "unitary_stat": 15.6975,
+        "wait": 86.10249999999999,
+        "CSI": 93.72500000000001
+      }
+    },
+    "T5.2": {
+      "verdict": "\u672a\u83b7\u652f\u6301\uff08\u672a\u89e6\u53d1\u8bc1\u4f2a\u7ebf\uff09",
+      "cell": "CDL_A_3",
+      "means": {
+        "none": 91.9025,
+        "phase_stat": 91.01750000000001,
+        "unitary_stat": 92.73750000000001,
+        "wait": 92.72500000000001,
+        "CSI": 93.91499999999999
+      }
+    },
+    "T5.3": {
+      "verdict": "\u89e6\u53d1\u8bc1\u4f2a\u7ebf",
+      "cell": "CDL_B_30",
+      "means": {
+        "none": 21.6875,
+        "phase_stat": 60.11,
+        "unitary_stat": 80.03999999999999,
+        "wait": 64.92,
+        "CSI": 93.8725
+      }
+    },
+    "T5.4": {
+      "verdict": "\u672c\u56fa\u5b9a\u5b9e\u9a8c\u652f\u6301",
+      "success_cells": 3
+    },
+    "T5.5": {
+      "verdict": "\u672c\u56fa\u5b9a\u5b9e\u9a8c\u652f\u6301",
+      "wait_minus_unitary_pp": {
+        "CDL_A_3": -0.012500000000002842,
+        "CDL_B_30": -15.11999999999999
+      }
+    }
+  }
+}
