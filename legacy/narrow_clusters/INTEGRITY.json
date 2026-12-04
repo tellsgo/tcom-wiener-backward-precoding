@@ -1,0 +1,281 @@
+{
+  "input_files": 122,
+  "input_changed": [],
+  "frozen_checks": [
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "V1/SPEC.md",
+      "unchanged": true
+    },
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "shared/src/experiment.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "shared/src/learning_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "shared/src/geometry_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "shared/src/communication.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "shared/src/communication_original.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "shared/src/run_learning.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "shared/configs/config.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V1/freeze_manifest.json",
+      "file": "shared/configs/communication.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "V2/SPEC.md",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "shared/src/experiment.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "shared/src/learning_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "shared/src/geometry_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "shared/src/communication.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "shared/src/communication_original.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "shared/src/run_learning.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "shared/configs/config.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V2/freeze_manifest.json",
+      "file": "shared/configs/communication.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_message.json",
+      "file": "V3/src/message.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_message.json",
+      "file": "V3/SPEC.md",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_message.json",
+      "file": "shared/src/communication.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_message.json",
+      "file": "shared/src/experiment.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_message.json",
+      "file": "shared/configs/communication.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "V3/SPEC.md",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "shared/src/experiment.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "shared/src/learning_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "shared/src/geometry_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "shared/src/communication.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "shared/src/communication_original.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "shared/src/run_learning.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "shared/configs/config.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V3/freeze_manifest.json",
+      "file": "shared/configs/communication.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "V4/SPEC.md",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "shared/src/experiment.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "shared/src/learning_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "shared/src/geometry_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "shared/src/communication.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "shared/src/communication_original.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "shared/src/run_learning.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "shared/configs/config.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "shared/configs/communication.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V4/freeze_manifest.json",
+      "file": "V4/src/probe.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "V5/SPEC.md",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "shared/src/experiment.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "shared/src/learning_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "shared/src/geometry_core.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "shared/src/communication.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "shared/src/communication_original.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "shared/src/run_learning.py",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "shared/configs/config.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V5/freeze_manifest.json",
+      "file": "shared/configs/communication.json",
+      "unchanged": true
+    },
+    {
+      "manifest": "V6/freeze_manifest.json",
+      "file": "SPEC.md",
+      "unchanged": true
+    },
+    {
+      "manifest": "V6/freeze_manifest.json",
+      "file": "src/download.py",
+      "unchanged": true
+    }
+  ],
+  "message_norm_clips": {
+    "phase": 7170,
+    "phase2": 5932,
+    "phase1": 4834,
+    "scalar": 7170,
+    "doppler": 4173,
+    "csi": 0
+  },
+  "training_rows": 1176,
+  "checks": "unique rows, finite CE, RF budgets, peak power, frozen hashes, input hashes"
+}

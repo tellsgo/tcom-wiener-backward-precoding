@@ -1,0 +1,14 @@
+{
+  "time": 1791992774.5575502,
+  "hashes": {
+    "V3/SPEC.md": "a838258f5f20eeaf1fbb9e13aff285bb63f3a933f2756d7ddcd1452362406587",
+    "shared/src/experiment.py": "5c0cec504501dff59e8bb219fadeb0c9b548dd0522a8ff4ca8ff215f6e8ad7ca",
+    "shared/src/learning_core.py": "a62eb79ddd40013fc899413ae593125a131afb9ce5372276bfa08af3dfa91f9a",
+    "shared/src/geometry_core.py": "fec3c0be1dd10e5b840a489cade37dca92d1fa4e043e397d835406024413515a",
+    "shared/src/communication.py": "867f1ad565402fbe36d953ed11836a10034f64afb3fede5d03f7fc63fdd93538",
+    "shared/src/communication_original.py": "e01d3999c015cb5aa33a284d94d5c1a8cc51bff5b7f534c37ada6acf38ff309f",
+    "shared/src/run_learning.py": "044ca06c093ae8df81b2212754ed9969ce2a045eb202d637aa171b7809642d92",
+    "shared/configs/config.json": "ad94d10afba90bcd07c605ea2f298b9aabdf6f30ce574afd36ef09cb1718aed6",
+    "shared/configs/communication.json": "c8d12f04a8cc9d02b844554636233f40d7a0e99a64c19af13b8de5e4d9feb8bd"
+  }
+}
