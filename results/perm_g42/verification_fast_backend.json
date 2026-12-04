@@ -1,0 +1,36 @@
+[
+  {
+    "n": 7,
+    "diagnostic_seed": 842888888,
+    "candidate_count": 128,
+    "errors": {
+      "W": 1.310110211561571e-15,
+      "w": 7.105427357601002e-15,
+      "b": 7.965850201685498e-15,
+      "ce": 1.6930901125533637e-15,
+      "accuracy": 0.0
+    },
+    "old_seconds": 1.069694995880127,
+    "new_seconds": 0.6798567771911621,
+    "speedup": 1.5734122711839205,
+    "float_dtype": "float64",
+    "complex_dtype": "complex128"
+  },
+  {
+    "n": 9,
+    "diagnostic_seed": 842888888,
+    "candidate_count": 128,
+    "errors": {
+      "W": 1.0838898772828417e-15,
+      "w": 6.175615574477433e-15,
+      "b": 9.769962616701378e-15,
+      "ce": 2.1094237467877974e-15,
+      "accuracy": 0.0
+    },
+    "old_seconds": 1.14408540725708,
+    "new_seconds": 0.7508378028869629,
+    "speedup": 1.5237450789745597,
+    "float_dtype": "float64",
+    "complex_dtype": "complex128"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "n": 7,
+    "angle": 15,
+    "LAP_index": 1279,
+    "LAP_mean_accuracy": 0.99542236328125,
+    "sample_best_index": 1255,
+    "sample_best_mean_accuracy": 0.99591064453125,
+    "sample_best_minus_LAP": 0.00048828125,
+    "candidates_strictly_more_accurate": 14,
+    "LAP_score": 3.7358036717944616,
+    "sample_best_score": 3.5073250318486235,
+    "selection_bias_warning": "Descriptive in-sample candidate maximum, not a confirmed expected-accuracy advantage"
+  },
+  {
+    "n": 7,
+    "angle": 37,
+    "LAP_index": 2014,
+    "LAP_mean_accuracy": 0.99554443359375,
+    "sample_best_index": 1815,
+    "sample_best_mean_accuracy": 0.995697021484375,
+    "sample_best_minus_LAP": 0.000152587890625,
+    "candidates_strictly_more_accurate": 9,
+    "LAP_score": 3.1547883554382086,
+    "sample_best_score": 2.4713704500314506,
+    "selection_bias_warning": "Descriptive in-sample candidate maximum, not a confirmed expected-accuracy advantage"
+  },
+  {
+    "n": 7,
+    "angle": 73,
+    "LAP_index": 1918,
+    "LAP_mean_accuracy": 0.99560546875,
+    "sample_best_index": 2019,
+    "sample_best_mean_accuracy": 0.995697021484375,
+    "sample_best_minus_LAP": 9.1552734375e-05,
+    "candidates_strictly_more_accurate": 4,
+    "LAP_score": 3.8485790236461486,
+    "sample_best_score": 2.7470537942052493,
+    "selection_bias_warning": "Descriptive in-sample candidate maximum, not a confirmed expected-accuracy advantage"
+  },
+  {
+    "n": 9,
+    "angle": 15,
+    "LAP_index": 138690,
+    "LAP_mean_accuracy": 0.9968414306640625,
+    "sample_best_index": 133652,
+    "sample_best_mean_accuracy": 0.997039794921875,
+    "sample_best_minus_LAP": 0.0001983642578125,
+    "candidates_strictly_more_accurate": 40,
+    "LAP_score": 4.53723693480688,
+    "sample_best_score": 3.416013843805439,
+    "selection_bias_warning": "Descriptive in-sample candidate maximum, not a confirmed expected-accuracy advantage"
+  },
+  {
+    "n": 9,
+    "angle": 37,
+    "LAP_index": 357364,
+    "LAP_mean_accuracy": 0.996368408203125,
+    "sample_best_index": 356742,
+    "sample_best_mean_accuracy": 0.9965362548828125,
+    "sample_best_minus_LAP": 0.0001678466796875,
+    "candidates_strictly_more_accurate": 31,
+    "LAP_score": 2.5030375385450276,
+    "sample_best_score": 2.336340546696459,
+    "selection_bias_warning": "Descriptive in-sample candidate maximum, not a confirmed expected-accuracy advantage"
+  },
+  {
+    "n": 9,
+    "angle": 73,
+    "LAP_index": 45507,
+    "LAP_mean_accuracy": 0.996490478515625,
+    "sample_best_index": 256768,
+    "sample_best_mean_accuracy": 0.99700927734375,
+    "sample_best_minus_LAP": 0.000518798828125,
+    "candidates_strictly_more_accurate": 1067,
+    "LAP_score": 4.362174149124105,
+    "sample_best_score": 3.109685674511921,
+    "selection_bias_warning": "Descriptive in-sample candidate maximum, not a confirmed expected-accuracy advantage"
+  }
+]
