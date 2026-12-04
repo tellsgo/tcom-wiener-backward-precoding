@@ -1,0 +1,28 @@
+{
+ "hashes": {
+  "configs/config.json": "7885a2f1d6da58c5f3dc2e34316581447e79045ee65bf74dc359a81596f587ab",
+  "src/base.py": "6f966d594f2d4d37ff62e7272ccfa9ec76ede3f56661cb38afbe01e1290a6e2f",
+  "src/channels.py": "04c361679eee9ba732a68015850abefe14043c1c003b93a0bd08b807acf136fc",
+  "src/common.py": "668c015a1c24a015ba074a19af43d51331108b3a49869b050b68e69d5e1ac792",
+  "src/mobility.py": "bd2836033a1c254e5080742344848203a161e84e2fa7695e7b8214b8ece91a56",
+  "src/train_e1.py": "ca341e7fae652ad263e97fb00870557c22a322017870dad8123c06c13bd411df",
+  "src/run_e1.py": "e06b847586a221dc94ae780411744155fd22c618954ad9fc9953d5dc1d3ba8bb",
+  "src/mobility2.py": "23da997c28228470201d178e6bf7e32a65370f830be322b11934ce283d4cd1c0",
+  "src/train_e2.py": "af4c8fa1f819fa39ae88280df768f7856b457f6a43c4d079f41f2d7027501027",
+  "src/run_e2.py": "fb4e7ea62b15f42c07e088d3e35519e5f1a96766894681777beae07438e5e5f9"
+ },
+ "note": "2026-11-21 scale control (batch 1: train_e1/run_e1) and batch 2 (mobility2/train_e2/run_e2); mobility.py, channels.py, base.py identical to ext16",
+ "hashes_as_run": {
+  "configs/config.json": "7885a2f1d6da58c5f3dc2e34316581447e79045ee65bf74dc359a81596f587ab",
+  "src/base.py": "6f966d594f2d4d37ff62e7272ccfa9ec76ede3f56661cb38afbe01e1290a6e2f",
+  "src/channels.py": "04c361679eee9ba732a68015850abefe14043c1c003b93a0bd08b807acf136fc",
+  "src/common.py": "668c015a1c24a015ba074a19af43d51331108b3a49869b050b68e69d5e1ac792",
+  "src/mobility.py": "bd2836033a1c254e5080742344848203a161e84e2fa7695e7b8214b8ece91a56",
+  "src/train_e1.py": "ca341e7fae652ad263e97fb00870557c22a322017870dad8123c06c13bd411df",
+  "src/run_e1.py": "e06b847586a221dc94ae780411744155fd22c618954ad9fc9953d5dc1d3ba8bb",
+  "src/mobility2.py": "23da997c28228470201d178e6bf7e32a65370f830be322b11934ce283d4cd1c0",
+  "src/train_e2.py": "af4c8fa1f819fa39ae88280df768f7856b457f6a43c4d079f41f2d7027501027",
+  "src/run_e2.py": "fb4e7ea62b15f42c07e088d3e35519e5f1a96766894681777beae07438e5e5f9"
+ },
+ "public_note": "hashes recomputed after removing host paths and orchestration-only files; hashes_as_run are the hashes checked when the results were produced"
+}

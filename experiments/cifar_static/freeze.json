@@ -1,0 +1,27 @@
+{
+ "frozen_utc": "2026-10-24T10:00:22.331913+00:00",
+ "hashes": {
+  "SPEC.md": "36df048e796929a013d8feff0a3744307b2781895b812cd71f7fe5d0facbe0d9",
+  "configs/config.json": "0cacbfb8380667c4e093802f699384c68050afbaf4b10656a8037bdee68fffcd",
+  "src/audit.py": "549eefdb2dd3826df870151177c7d4fcf57965eb73426ea000aef7d11ad491ac",
+  "src/launch.py": "20e62664d7e1c9c0c6846ad1074c5fb72905261627367ed40425a2b250b9c52d",
+  "src/common.py": "668c015a1c24a015ba074a19af43d51331108b3a49869b050b68e69d5e1ac792",
+  "src/train.py": "b36724ff6f7e5b47eff7694f5c83e49f2a3c7ade7e05814c5c6161797132cb25",
+  "src/channels.py": "0438954785e141547c605229dc4e866ff2cc157c7d4e284477f67ca77b151765",
+  "src/base.py": "6f966d594f2d4d37ff62e7272ccfa9ec76ede3f56661cb38afbe01e1290a6e2f",
+  "src/report.py": "1b1f2d9d4df223079493c2e2797fcb48932e1710e1fa11140e756634cbf89b4b"
+ },
+ "hashes_as_run": {
+  "SPEC.md": "36df048e796929a013d8feff0a3744307b2781895b812cd71f7fe5d0facbe0d9",
+  "configs/config.json": "0cacbfb8380667c4e093802f699384c68050afbaf4b10656a8037bdee68fffcd",
+  "src/audit.py": "549eefdb2dd3826df870151177c7d4fcf57965eb73426ea000aef7d11ad491ac",
+  "src/launch.py": "20e62664d7e1c9c0c6846ad1074c5fb72905261627367ed40425a2b250b9c52d",
+  "src/common.py": "668c015a1c24a015ba074a19af43d51331108b3a49869b050b68e69d5e1ac792",
+  "src/train.py": "b36724ff6f7e5b47eff7694f5c83e49f2a3c7ade7e05814c5c6161797132cb25",
+  "src/channels.py": "0438954785e141547c605229dc4e866ff2cc157c7d4e284477f67ca77b151765",
+  "src/base.py": "6f966d594f2d4d37ff62e7272ccfa9ec76ede3f56661cb38afbe01e1290a6e2f",
+  "src/report.py": "1b1f2d9d4df223079493c2e2797fcb48932e1710e1fa11140e756634cbf89b4b",
+  "sources/TASK_BRIEF_EXP_T5.md": "18a8a2632cfe4504e2fd994877310c0660374d14f15e5f88fcd56b43f3fa3a89"
+ },
+ "public_note": "hashes recomputed after removing host paths and orchestration-only files; hashes_as_run are the hashes checked when the results were produced"
+}

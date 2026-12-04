@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/src/experiment.py", line 203, in <module>
+    try:execute()
+  File "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/src/experiment.py", line 179, in execute
+    freeze_check();numerical_audit();gate={}
+  File "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/src/experiment.py", line 149, in numerical_audit
+    g=geometry(cell,seed);info,m=channel_info(g);joint=np.block([[g['rs'],g['rt'].conj().T],[g['rt'],g['rs']]])
+  File "$WORK/2026-10-19/pbp-tcom/runs/20261019_082227_exp_t2/src/experiment.py", line 35, in geometry
+    c00=(a*w)@a.conj().T;c10=(a*w*dop)@a.conj().T
+FloatingPointError: divide by zero encountered in matmul

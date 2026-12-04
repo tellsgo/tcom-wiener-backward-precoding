@@ -1,0 +1,58 @@
+{
+ "true": {
+  "phase": 0.248,
+  "unitary": 0.346,
+  "matched": 0.38,
+  "wiener": 0.399
+ },
+ "speed+5%": {
+  "phase": 0.218,
+  "unitary": 0.306,
+  "matched": 0.332,
+  "wiener": 0.347
+ },
+ "speed+10%": {
+  "phase": 0.147,
+  "unitary": 0.213,
+  "matched": 0.219,
+  "wiener": 0.229
+ },
+ "heading+10deg": {
+  "phase": 0.221,
+  "unitary": 0.255,
+  "matched": 0.286,
+  "wiener": 0.294
+ },
+ "heading+20deg": {
+  "phase": 0.194,
+  "unitary": 0.169,
+  "matched": 0.174,
+  "wiener": 0.174
+ },
+ "pilots16": {
+  "phase": 0.224,
+  "unitary": 0.259,
+  "matched": 0.257,
+  "wiener": 0.255
+ },
+ "pilots64": {
+  "phase": 0.24,
+  "unitary": 0.303,
+  "matched": 0.325,
+  "wiener": 0.338
+ },
+ "pilots256": {
+  "phase": 0.246,
+  "unitary": 0.329,
+  "matched": 0.359,
+  "wiener": 0.377
+ },
+ "delay_best_phase_within_budget": {
+  "25ms": 0.288,
+  "50ms": 0.29
+ },
+ "zero_delay": {
+  "R": 0.249,
+  "P": 0.347
+ }
+}

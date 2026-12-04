@@ -1,0 +1,9 @@
+{
+  "started_utc": "2026-10-19T00:26:47.748081+00:00",
+  "pid": 45703,
+  "python": "3.9.6 (default, Aug 25 2026, 21:26:21) \n[Clang 21.0.0 (clang-2100.3.34.2)]",
+  "numpy": "2.0.2",
+  "host": "gthmacbook",
+  "threads": 1,
+  "deadline": "2026-10-19T14:19:00+08:00"
+}

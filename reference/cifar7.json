@@ -1,0 +1,142 @@
+{
+ "TDL": {
+  "R": 0.0,
+  "P": 0.0,
+  "acc": {
+   "none": 14.21,
+   "phase_stat": 15.75,
+   "unitary_stat": 15.6975,
+   "wait": 86.10249999999999,
+   "wiener_stat": 14.21,
+   "CSI": 93.72500000000001
+  },
+  "epoch80": {
+   "none": null,
+   "phase_stat": null,
+   "unitary_stat": null,
+   "wait": 29.5,
+   "wiener_stat": null,
+   "CSI": 7
+  }
+ },
+ "CDL_A_3": {
+  "R": 0.24940750230341602,
+  "P": 0.6455331547840303,
+  "acc": {
+   "none": 91.9025,
+   "phase_stat": 91.0175,
+   "unitary_stat": 92.73750000000001,
+   "wait": 92.72500000000001,
+   "wiener_stat": 93.075,
+   "CSI": 93.915
+  },
+  "epoch80": {
+   "none": 17,
+   "phase_stat": 18,
+   "unitary_stat": 12.25,
+   "wait": 11.5,
+   "wiener_stat": 11,
+   "CSI": 6.75
+  }
+ },
+ "CDL_A_30": {
+  "R": 0.16361675822913896,
+  "P": 0.2811586933843201,
+  "acc": {
+   "none": 14.612499999999999,
+   "phase_stat": 34.565,
+   "unitary_stat": 74.5075,
+   "wait": 24.5975,
+   "wiener_stat": 87.2875,
+   "CSI": 93.98750000000001
+  },
+  "epoch80": {
+   "none": null,
+   "phase_stat": null,
+   "unitary_stat": null,
+   "wait": null,
+   "wiener_stat": 27.5,
+   "CSI": 7.25
+  }
+ },
+ "CDL_B_3": {
+  "R": 0.5804146604273924,
+  "P": 0.7816905304503259,
+  "acc": {
+   "none": 87.815,
+   "phase_stat": 93.53,
+   "unitary_stat": 93.4375,
+   "wait": 93.19,
+   "wiener_stat": 93.6375,
+   "CSI": 93.695
+  },
+  "epoch80": {
+   "none": 29.5,
+   "phase_stat": 10,
+   "unitary_stat": 9,
+   "wait": 10.75,
+   "wiener_stat": 8.75,
+   "CSI": 7
+  }
+ },
+ "CDL_B_30": {
+  "R": 0.1044392719145796,
+  "P": 0.22166638059772453,
+  "acc": {
+   "none": 21.6875,
+   "phase_stat": 60.11,
+   "unitary_stat": 80.03999999999999,
+   "wait": 64.92,
+   "wiener_stat": 85.86,
+   "CSI": 93.8725
+  },
+  "epoch80": {
+   "none": null,
+   "phase_stat": null,
+   "unitary_stat": null,
+   "wait": null,
+   "wiener_stat": 31,
+   "CSI": 7
+  }
+ },
+ "CDL_C_3": {
+  "R": 0.4063169345615594,
+  "P": 0.6404593560276017,
+  "acc": {
+   "none": 91.2775,
+   "phase_stat": 93.375,
+   "unitary_stat": 93.4175,
+   "wait": 93.445,
+   "wiener_stat": 93.6875,
+   "CSI": 93.9575
+  },
+  "epoch80": {
+   "none": 19,
+   "phase_stat": 9,
+   "unitary_stat": 9.75,
+   "wait": 9.75,
+   "wiener_stat": 9,
+   "CSI": 7
+  }
+ },
+ "CDL_C_30": {
+  "R": 0.18989188112261826,
+  "P": 0.22257781279448935,
+  "acc": {
+   "none": 13.745000000000001,
+   "phase_stat": 89.005,
+   "unitary_stat": 89.815,
+   "wait": 83.935,
+   "wiener_stat": 91.15,
+   "CSI": 93.775
+  },
+  "epoch80": {
+   "none": null,
+   "phase_stat": 25.25,
+   "unitary_stat": 23.25,
+   "wait": null,
+   "wiener_stat": 18.75,
+   "CSI": 6.75
+  }
+ }
+}

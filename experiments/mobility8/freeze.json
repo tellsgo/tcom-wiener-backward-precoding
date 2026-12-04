@@ -1,0 +1,23 @@
+{
+ "hashes": {
+  "configs/config.json": "a4872effe96a4ee0279f303e90c74817d05ce131e8e3812fb734717b2d6b3442",
+  "src/base.py": "6f966d594f2d4d37ff62e7272ccfa9ec76ede3f56661cb38afbe01e1290a6e2f",
+  "src/channels.py": "04c361679eee9ba732a68015850abefe14043c1c003b93a0bd08b807acf136fc",
+  "src/common.py": "668c015a1c24a015ba074a19af43d51331108b3a49869b050b68e69d5e1ac792",
+  "src/mobility.py": "bd2836033a1c254e5080742344848203a161e84e2fa7695e7b8214b8ece91a56",
+  "src/run_jobs.py": "fa98b3de7b48a88b6f9a2d643bce705c02a57783b5ea3e6ed5ccd2ac75c6c0c9",
+  "src/train.py": "0b757d1654eb6385579682b915099a7c98ed5692046eed39a3282e26a1c11979"
+ },
+ "note": " | 2026-11-20 seeds 51024105-108 added (all 10 arms), arm-major job order",
+ "hashes_as_run": {
+  "configs/config.json": "a4872effe96a4ee0279f303e90c74817d05ce131e8e3812fb734717b2d6b3442",
+  "src/base.py": "6f966d594f2d4d37ff62e7272ccfa9ec76ede3f56661cb38afbe01e1290a6e2f",
+  "src/channels.py": "04c361679eee9ba732a68015850abefe14043c1c003b93a0bd08b807acf136fc",
+  "src/common.py": "668c015a1c24a015ba074a19af43d51331108b3a49869b050b68e69d5e1ac792",
+  "src/gtask_local.py": "81fc26367e34441694495ccfac5f4392675fe011959fa4b74641cdbeac9216c6",
+  "src/mobility.py": "bd2836033a1c254e5080742344848203a161e84e2fa7695e7b8214b8ece91a56",
+  "src/run_jobs.py": "fa98b3de7b48a88b6f9a2d643bce705c02a57783b5ea3e6ed5ccd2ac75c6c0c9",
+  "src/train.py": "0b757d1654eb6385579682b915099a7c98ed5692046eed39a3282e26a1c11979"
+ },
+ "public_note": "hashes recomputed after removing host paths and orchestration-only files; hashes_as_run are the hashes checked when the results were produced"
+}

@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-10-19T00:26:47.010442+00:00",
+  "hashes": {
+    "SPEC.md": "c3260168ee7ddf2b4e6aa7d2424da3a87868293bdb26528569ed24f11ca2a09e",
+    "configs/config.json": "ca2a8ff8e7fcce6eed162cc79aaa5ee19118a6b9483417ea50909285026c0377",
+    "src/audit.py": "19bc441b10d731e6ac634224a8c4581b4784a448d5a3b88a2a5768fd1090fb5c",
+    "src/experiment.py": "2ef82093527561e5f0850d9c084db00ba5e4a2e9e420953f3ecade28fb602aec",
+    "src/freeze.py": "642923c548876d4ecce5ced424cab100e9383fb9e03e27abe7c1bbced71c0570",
+    "src/g41.py": "c052ced0e1fbf1f3265c8ef661e5b22c1b585b700c7e59a979dc2c1fbc8fd1b2",
+    "src/g53.py": "0b608a41a41693c9c7fe5684610ee7dede4bde9fc473837181840480ca6b22af",
+    "src/primitives.py": "592396a9cbcf6de15040adef7836c3fb4e3aa6840bc84169316d0bdab348ddaa",
+    "src/report.py": "a081f0648fc1447f254625b85f83748077b032c48d80656e47d1d4c0192fb60c",
+    "src/setup.py": "6a45154881746615bb2af5c12c7cefcd7b20ebbfccec1de4574c4ebafc1aadf7"
+  }
+}

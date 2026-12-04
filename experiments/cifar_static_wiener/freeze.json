@@ -1,0 +1,32 @@
+{
+ "hashes": {
+  "configs/config.json": "dccc7fc9330bd459eca229160c8a0db4720fb449cc1e66c8b6ecd5f1fc4f0486",
+  "src/audit.py": "549eefdb2dd3826df870151177c7d4fcf57965eb73426ea000aef7d11ad491ac",
+  "src/base.py": "6f966d594f2d4d37ff62e7272ccfa9ec76ede3f56661cb38afbe01e1290a6e2f",
+  "src/channels.py": "792baf8dcc61319829768aae2f5b70e28f1754a8e3b17e474907f45764d52459",
+  "src/common.py": "668c015a1c24a015ba074a19af43d51331108b3a49869b050b68e69d5e1ac792",
+  "src/launch.py": "20e62664d7e1c9c0c6846ad1074c5fb72905261627367ed40425a2b250b9c52d",
+  "src/report.py": "1b1f2d9d4df223079493c2e2797fcb48932e1710e1fa11140e756634cbf89b4b",
+  "src/run_jobs.py": "77257d3c06f87c80f2fbf1a49304fedf1f4aa8cd558c6a2e1cb1a2a9f1c99b07",
+  "src/train.py": "73c67f8fbd33cbe42a8541f4078b2c8193f90a48b3ca5ee0ce963de7df934634"
+ },
+ "note": "2026-11-20 Wiener arm M=C00^{-1}C10 (spectral-norm 1) on the six CDL cells; banks regenerated, checked against gpu-host-2 banks",
+ "hashes_as_run": {
+  "configs/config.json": "dccc7fc9330bd459eca229160c8a0db4720fb449cc1e66c8b6ecd5f1fc4f0486",
+  "src/audit.py": "549eefdb2dd3826df870151177c7d4fcf57965eb73426ea000aef7d11ad491ac",
+  "src/base.py": "6f966d594f2d4d37ff62e7272ccfa9ec76ede3f56661cb38afbe01e1290a6e2f",
+  "src/bootstrap_host.py": "db18fc30d851f2bc0c2b6def936675be980bb27cf0b6c6fd3c238b1c6b9f6e23",
+  "src/channels.py": "792baf8dcc61319829768aae2f5b70e28f1754a8e3b17e474907f45764d52459",
+  "src/closeout_remote.py": "2c29219e58ba8d31ab387dfa74f53bd520abefc6fe9cdaa1c686e6861221543e",
+  "src/common.py": "668c015a1c24a015ba074a19af43d51331108b3a49869b050b68e69d5e1ac792",
+  "src/finalize_local.py": "66fafdf2f9547dd40dbd9effc772d3980a1af388705559049de04eda7744ae74",
+  "src/gtask_local.py": "81fc26367e34441694495ccfac5f4392675fe011959fa4b74641cdbeac9216c6",
+  "src/launch.py": "20e62664d7e1c9c0c6846ad1074c5fb72905261627367ed40425a2b250b9c52d",
+  "src/monitor.py": "a30ffc78fd9655396dc699344453eac7c79a98d7003d1d8b3051e594bd48e120",
+  "src/report.py": "1b1f2d9d4df223079493c2e2797fcb48932e1710e1fa11140e756634cbf89b4b",
+  "src/run_jobs.py": "77257d3c06f87c80f2fbf1a49304fedf1f4aa8cd558c6a2e1cb1a2a9f1c99b07",
+  "src/train.py": "73c67f8fbd33cbe42a8541f4078b2c8193f90a48b3ca5ee0ce963de7df934634",
+  "src/verify_delivery.py": "b31399a6dc1979fc5490a067b31169a1dd3d30fea092adebe4a4e11035cebe61"
+ },
+ "public_note": "hashes recomputed after removing host paths and orchestration-only files; hashes_as_run are the hashes checked when the results were produced"
+}
