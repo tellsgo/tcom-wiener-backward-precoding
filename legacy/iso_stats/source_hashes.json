@@ -1,0 +1,46 @@
+[
+  {
+    "path": "$WORK/2026-10-17/pbp-day0/TASK_BRIEF_CHAXIN_U2b.md",
+    "sha256": "4866df28d33f7e56aa994df520829d86aff6e0ff59a1c5a851de6df017d942b2"
+  },
+  {
+    "path": "$WORK/2026-10-17/pbp-day0/input/U2b/THEOREM_DRAFT.md",
+    "sha256": "6c2fddb327eb6a26652af43d9283479c8f662ccec7a25af0cf01e54af2ad3766"
+  },
+  {
+    "path": "$WORK/2026-10-17/pbp-day0/input/U2b/WORKS.md",
+    "sha256": "9e119ae1e646a683cf8f3d6799249fe2ae572c849cbfc6714ea1f5137c082a5f"
+  },
+  {
+    "path": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_073456/E6/REPORT.md",
+    "sha256": "5d0b6a38d526dcc224a8c4709e0e740db481ea95131fd8e23182d6cf1c5e5cbf"
+  },
+  {
+    "path": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_073456/TEACHING_ANCHOR.md",
+    "sha256": "8323a672ea5982e0bbbbc43b0c1bc098826f311e8751d862739b0900f6c2a596"
+  },
+  {
+    "path": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_084024_unitary/U4/REPORT.md",
+    "sha256": "9ef72fe18b638c9573e7fad3f669ef7c5b41a9663bde93a0af4be862d4ebc4f4"
+  },
+  {
+    "path": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_084024_unitary/MATH_U1.md",
+    "sha256": "2fc68975d3803b528710447166aa92929cc8cedffd52a35d2c0f06ac33e17288"
+  },
+  {
+    "path": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_075236_math/VERIFY_MATH.md",
+    "sha256": "4247275f8c676b2558feed318e178fe959c9da8de819ecfe2993abd093c79449"
+  },
+  {
+    "path": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_183000_g41/VERDICT.md",
+    "sha256": "b8dee42d65bedf75f5eab3bded8326d30b23005983973f96faf4e4f03319c860"
+  },
+  {
+    "path": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_191408_g53/VERDICT.md",
+    "sha256": "c8abc85d9dc3bade5d9f4f2079be20bf046a86bf4bf1e0ee387d230fbff34968"
+  },
+  {
+    "path": "$WORK/2026-10-15/physical-bp-phase-verify/runs/20261015_193323_g56/VERDICT.md",
+    "sha256": "3a39967fb7f19109de0d85e26d98b239ec25d5ad9a241078fa7511b2e0f9a5e0"
+  }
+]

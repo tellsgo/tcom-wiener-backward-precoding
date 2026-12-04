@@ -1,0 +1,10 @@
+{
+  "required_deliverables_present": true,
+  "markdown_and_links_issues": [],
+  "svd_formula_error": 4.440892098500626e-16,
+  "polar_attainment_error": 1.1102230246251565e-15,
+  "finite_width_quadrature_error": 3.3306690738754696e-16,
+  "physical_Herm_B_min": -0.29708809755840987,
+  "all_six_verdicts_present": true,
+  "no_training": true
+}

@@ -1,0 +1,362 @@
+{
+  "parameters": {
+    "N": 3,
+    "spacing_lambda": 0.5,
+    "d_lambda": 0.383,
+    "center_deg": 35.0,
+    "gamma": 0.15,
+    "model": "equal-power point clusters; steering and motion both cos(theta)"
+  },
+  "selected": [
+    {
+      "gap_deg": 0.0,
+      "halfwidth_deg": 0.0,
+      "delta_space": 2.220446049250313e-16,
+      "polar": 1.0000000000000002,
+      "scalar": 1.0,
+      "draft_lower_bound": 0.0,
+      "exact_point_polar": 1.0,
+      "q": 1.0,
+      "halfphase": 0.0,
+      "rank_C00": 1,
+      "lambda_min_C00": -2.220446049250314e-16,
+      "correct_objective": 0.9999999999999997,
+      "draft_objective": -0.6960460459161281
+    },
+    {
+      "gap_deg": 1.0,
+      "halfwidth_deg": 0.0,
+      "delta_space": 5.024351734661536e-08,
+      "polar": 0.9999256946406264,
+      "scalar": 0.9999256443971091,
+      "draft_lower_bound": 2.0602852919173758e-06,
+      "exact_point_polar": 0.9999256946406261,
+      "q": 0.9996620958049355,
+      "halfphase": 0.012194795969477664,
+      "rank_C00": 2,
+      "lambda_min_C00": 3.061067028318352e-16,
+      "correct_objective": 0.9999256946406258,
+      "draft_objective": -0.7132958062237176
+    },
+    {
+      "gap_deg": 5.0,
+      "halfwidth_deg": 0.0,
+      "delta_space": 3.765025175006542e-05,
+      "polar": 0.9979966978165679,
+      "scalar": 0.9979590475648178,
+      "draft_lower_bound": 0.0002955724362427353,
+      "exact_point_polar": 0.9979966978165683,
+      "q": 0.9907427030695396,
+      "halfphase": 0.06390065822954344,
+      "rank_C00": 2,
+      "lambda_min_C00": 5.748481452740568e-17,
+      "correct_objective": 0.9979966978165686,
+      "draft_objective": -0.7801967567640146
+    },
+    {
+      "gap_deg": 10.0,
+      "halfwidth_deg": 0.0,
+      "delta_space": 0.0007297242430543971,
+      "polar": 0.9916557736684407,
+      "scalar": 0.9909260494253863,
+      "draft_lower_bound": 0.0027470867642231636,
+      "exact_point_polar": 0.9916557736684406,
+      "q": 0.9591232270330562,
+      "halfphase": 0.13481622039052274,
+      "rank_C00": 2,
+      "lambda_min_C00": -2.1489315141168794e-16,
+      "correct_objective": 0.9916557736684405,
+      "draft_objective": -0.8524455343324567
+    },
+    {
+      "gap_deg": 14.5,
+      "halfwidth_deg": 0.0,
+      "delta_space": 0.0036984153391171892,
+      "polar": 0.9829233725609283,
+      "scalar": 0.9792249572218111,
+      "draft_lower_bound": 0.009380797055287082,
+      "exact_point_polar": 0.9829233725609281,
+      "q": 0.9074766831065406,
+      "halfphase": 0.20419293673679603,
+      "rank_C00": 2,
+      "lambda_min_C00": 2.660590506993605e-16,
+      "correct_objective": 0.982923372560928,
+      "draft_objective": -0.8945218347410719
+    },
+    {
+      "gap_deg": 18.5,
+      "halfwidth_deg": 0.0,
+      "delta_space": 0.010726784455088345,
+      "polar": 0.9745190990534683,
+      "scalar": 0.96379231459838,
+      "draft_lower_bound": 0.02117474865194868,
+      "exact_point_polar": 0.9745190990534685,
+      "q": 0.8411818620259434,
+      "halfphase": 0.2699196894793,
+      "rank_C00": 2,
+      "lambda_min_C00": -3.773511676454245e-17,
+      "correct_objective": 0.9745190990534685,
+      "draft_objective": -0.9002691372956857
+    },
+    {
+      "gap_deg": 20.0,
+      "halfwidth_deg": 0.0,
+      "delta_space": 0.015034209672298293,
+      "polar": 0.9716955406602948,
+      "scalar": 0.9566613309879965,
+      "draft_lower_bound": 0.02748307552722345,
+      "exact_point_polar": 0.971695540660295,
+      "q": 0.8112444582161903,
+      "halfphase": 0.2954839353809012,
+      "rank_C00": 2,
+      "lambda_min_C00": 8.201037783936455e-17,
+      "correct_objective": 0.9716955406602947,
+      "draft_objective": -0.8919965874042054
+    },
+    {
+      "gap_deg": 30.0,
+      "halfwidth_deg": 0.0,
+      "delta_space": 0.07970673395969463,
+      "polar": 0.9680272860559147,
+      "scalar": 0.8883205520962201,
+      "draft_lower_bound": 0.1041894939170323,
+      "exact_point_polar": 0.9680272860559145,
+      "q": 0.5462366295048219,
+      "halfphase": 0.477121337752939,
+      "rank_C00": 2,
+      "lambda_min_C00": -4.5091659570428715e-17,
+      "correct_objective": 0.968027286055915,
+      "draft_objective": -0.654556714220841
+    },
+    {
+      "gap_deg": 35.8384812426677,
+      "halfwidth_deg": 0.0,
+      "delta_space": 0.14999999999999836,
+      "polar": 0.980556954511283,
+      "scalar": 0.8305569545112846,
+      "draft_lower_bound": 0.18034949772402245,
+      "exact_point_polar": 0.9805569545112831,
+      "q": 0.35234841066124273,
+      "halfphase": 0.5906893494886107,
+      "rank_C00": 2,
+      "lambda_min_C00": -2.061426355842678e-17,
+      "correct_objective": 0.9805569545112828,
+      "draft_objective": -0.3959558187137217
+    },
+    {
+      "gap_deg": 40.0,
+      "halfwidth_deg": 0.0,
+      "delta_space": 0.21035517784276492,
+      "polar": 0.9915558869579444,
+      "scalar": 0.7812007091151795,
+      "draft_lower_bound": 0.24729993365218045,
+      "exact_point_polar": 0.9915558869579444,
+      "q": 0.20772744699660098,
+      "halfphase": 0.6742094669485226,
+      "rank_C00": 2,
+      "lambda_min_C00": 4.610975451176291e-16,
+      "correct_objective": 0.9915558869579444,
+      "draft_objective": -0.2043960335331169
+    }
+  ],
+  "critical_exact_deg": 35.8384812426677,
+  "draft_implicit_root_deg": 30.337045420011282,
+  "draft_rhs_at_14_5_deg": 46.68182247179434,
+  "max_svd_closedform_error": 4.440892098500626e-16,
+  "max_polar_objective_error": 1.1102230246251565e-15,
+  "lower_bound_violating_grid_points": 800,
+  "finite_width_selected": [
+    {
+      "gap_deg": 0.0,
+      "halfwidth_deg": 1.0,
+      "delta_space": 8.499333414846433e-08,
+      "polar": 0.9999033636547482,
+      "scalar": 0.999903278661414,
+      "draft_lower_bound": 0.0,
+      "exact_point_polar": 1.0,
+      "q": 1.0,
+      "halfphase": 0.0,
+      "rank_C00": 3,
+      "lambda_min_C00": 1.4492190868917585e-08,
+      "correct_objective": 0.999903363654748,
+      "draft_objective": -0.6961222188125165
+    },
+    {
+      "gap_deg": 14.5,
+      "halfwidth_deg": 1.0,
+      "delta_space": 0.003735659517213885,
+      "polar": 0.982832136291527,
+      "scalar": 0.9790964767743131,
+      "draft_lower_bound": 0.009380797055287082,
+      "exact_point_polar": 0.9829233725609281,
+      "q": 0.9074766831065406,
+      "halfphase": 0.20419293673679603,
+      "rank_C00": 3,
+      "lambda_min_C00": 2.205862192440138e-05,
+      "correct_objective": 0.9828321362915265,
+      "draft_objective": -0.8943582446408223
+    },
+    {
+      "gap_deg": 40.0,
+      "halfwidth_deg": 1.0,
+      "delta_space": 0.21010806271075289,
+      "polar": 0.9911852260408233,
+      "scalar": 0.7810771633300704,
+      "draft_lower_bound": 0.24729993365218045,
+      "exact_point_polar": 0.9915558869579444,
+      "q": 0.20772744699660098,
+      "halfphase": 0.6742094669485226,
+      "rank_C00": 3,
+      "lambda_min_C00": 0.0004145642167189289,
+      "correct_objective": 0.9911852260408233,
+      "draft_objective": -0.20488019281339934
+    },
+    {
+      "gap_deg": 0.0,
+      "halfwidth_deg": 5.0,
+      "delta_space": 5.241162295543944e-05,
+      "polar": 0.9976371967065547,
+      "scalar": 0.9975847850835993,
+      "draft_lower_bound": 0.0,
+      "exact_point_polar": 1.0,
+      "q": 1.0,
+      "halfphase": 0.0,
+      "rank_C00": 3,
+      "lambda_min_C00": 9.039539545698674e-06,
+      "correct_objective": 0.9976371967065547,
+      "draft_objective": -0.6978217131527624
+    },
+    {
+      "gap_deg": 14.5,
+      "halfwidth_deg": 5.0,
+      "delta_space": 0.004697453975668009,
+      "polar": 0.980716605453409,
+      "scalar": 0.976019151477741,
+      "draft_lower_bound": 0.009380797055287082,
+      "exact_point_polar": 0.9829233725609281,
+      "q": 0.9074766831065406,
+      "halfphase": 0.20419293673679603,
+      "rank_C00": 3,
+      "lambda_min_C00": 0.0005581274138314506,
+      "correct_objective": 0.9807166054534094,
+      "draft_objective": -0.8902257006473326
+    },
+    {
+      "gap_deg": 40.0,
+      "halfwidth_deg": 5.0,
+      "delta_space": 0.20458804928650276,
+      "polar": 0.9827084862294178,
+      "scalar": 0.778120436942915,
+      "draft_lower_bound": 0.24729993365218045,
+      "exact_point_polar": 0.9915558869579444,
+      "q": 0.20772744699660098,
+      "halfphase": 0.6742094669485226,
+      "rank_C00": 3,
+      "lambda_min_C00": 0.010208463824771384,
+      "correct_objective": 0.9827084862294173,
+      "draft_objective": -0.2159017773684563
+    }
+  ],
+  "quadrature_64_128_max_error": 3.3306690738754696e-16,
+  "polar_descent_counterexample": {
+    "S": [
+      [
+        1.0,
+        0.9
+      ],
+      [
+        0.9,
+        1.0
+      ]
+    ],
+    "C": [
+      [
+        0.01,
+        0.0
+      ],
+      [
+        0.0,
+        -0.1
+      ]
+    ],
+    "B": [
+      [
+        0.05263157894736844,
+        -0.473684210526316
+      ],
+      [
+        -0.047368421052631594,
+        0.5263157894736844
+      ]
+    ],
+    "hermitian_eigenvalues": [
+      -0.06261741769964883,
+      0.6415647861207017
+    ],
+    "joint_covariance_min_eigenvalue": 0.053321010558635695,
+    "rho": 0.05500000000000002,
+    "delta": 0.009999999999999995,
+    "gradient": [
+      -0.9145142956773044,
+      -0.4045535848337568
+    ],
+    "directional_inner_product": -0.06261741769964885,
+    "eta": 0.1,
+    "loss_before": 0.4999999999999999,
+    "loss_after": 0.5065085279154048
+  },
+  "normal_positive_gap": {
+    "normality_commutator": 6.442132198238905e-16,
+    "delta": 0.6890027002007143
+  },
+  "nonnormal_zero_gap": {
+    "commutator": 0.42455255718413537,
+    "delta": 0.0
+  },
+  "isotropic_joint_field": {
+    "trace_rho": -0.0008482138478674396,
+    "polar": 0.5981328195389027,
+    "C00_min_eig": 0.6660021188680789
+  },
+  "isospectral_noise_control": [
+    {
+      "name": "aligned",
+      "singular_values": [
+        0.5,
+        0.5
+      ],
+      "pinv_white_noise_factor": 8.0,
+      "delta": 0.0,
+      "scalar": 0.5,
+      "polar": 0.5
+    },
+    {
+      "name": "cancelled",
+      "singular_values": [
+        0.5,
+        0.5
+      ],
+      "pinv_white_noise_factor": 8.0,
+      "delta": 0.5,
+      "scalar": 0.0,
+      "polar": 0.5
+    }
+  ],
+  "physical_polar_descent_counterexample": {
+    "gap_deg": 14.5,
+    "halfwidth_deg": 5.0,
+    "C00_min_eig": 0.0005581274138314506,
+    "joint_covariance_min_eig": 1.170221036525967e-12,
+    "Herm_B_eigenvalues": [
+      -0.29708809755840987,
+      0.7352715246020852,
+      2.6039258545604733
+    ],
+    "rho": 0.9807166054534088,
+    "eta": 0.1,
+    "loss_before": 0.5,
+    "loss_after": 0.5390624993183477
+  },
+  "no_training": true,
+  "runtime_seconds": 0.24840583299999996
+}
